@@ -25,7 +25,7 @@ This stage is read-only. Follow `shared/notion-rules.md`.
    Relevant means the session's entities and the pages later stages will edit, including existing journal entries. Do not report old inconsistencies with no link to this session.
    Use pages only to find conflicts. Do not add earlier events to the session record.
 4. **Present conflicts** in batches of 3 to 6, most important first. For each, show both versions and ask which is right, or whether this is a new development (the fact changed this session).
-5. **Record each resolution.** If a resolution changes a locked scene, update that scene record and say so. Resolutions that correct a campaign page are applied after `SUMMARY FINAL`.
+5. **Record each resolution.** If a resolution changes a locked scene, update that scene record and say so. Resolutions that correct a campaign page are proposed for review in stage 6 (entity pages) or the stage that owns that page.
 6. Save `03-conflicts.md`.
 
 If you find no conflicts, say so in one line, list what you checked, and go straight to stage 4.

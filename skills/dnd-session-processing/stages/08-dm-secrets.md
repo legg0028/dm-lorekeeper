@@ -4,18 +4,25 @@
 
 **Needs:** `04-summary.md` approved, including its DM-only list.
 **Produces:** Verified Secrets changes. Entries in `change-log.md`.
-**Done when:** Every item on the approved DM-only list is in DM Secrets and verified, or the log says why not.
+**Done when:** Every item on the approved DM-only list has been proposed, and every approved change is applied and verified.
 
-Follow `shared/notion-rules.md` and `shared/knowledge-categories.md`.
+Follow `shared/notion-rules.md` (including "Review before writing") and `shared/knowledge-categories.md`.
 
-## Steps
+## Draft (no writes)
 
-1. Reread DM Secrets (fresh read before editing).
-2. For each item in the DM-only list, find where it belongs. Add it, or amend the existing entry.
-3. For each secret the party discovered or partly discovered this session, update its entry to show what is now known and by whom (`Party` or a PC name). Keep the remaining hidden truth labelled `DM`.
+1. Reread DM Secrets (fresh read).
+2. For each item in the DM-only list, find where it belongs. Draft an addition, or an amendment to the existing entry.
+3. For each secret the party discovered or partly discovered this session, draft an update showing what is now known and by whom (`Party` or a PC name). Keep the remaining hidden truth labelled `DM`.
 4. Keep existing distinctions and uncertainty. Do not turn a theory, claim, or rumour into fact.
-5. Link related entity pages inline.
-6. Verify and log.
+5. Include inline links to related entity pages.
+
+## Review
+
+6. Show the items in `templates/change-review.md` format. Wait for `APPLY`.
+
+## Apply
+
+7. Make the approved changes. Verify and log.
 
 ## Do not
 

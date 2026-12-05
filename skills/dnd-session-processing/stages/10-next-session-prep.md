@@ -4,11 +4,11 @@
 
 **Needs:** `04-summary.md` approved. Hub and Secrets as verified in stages 7 and 8. `Session NN` (the preparation page for the session just played).
 **Produces:** `Session NN+1`, verified (format: `templates/session-preparation.md`). Entries in `change-log.md`.
-**Done when:** The page is created or updated in the right place and verified.
+**Done when:** The user has replied `APPLY` or `SKIP`, and any approved page is created or updated and verified.
 
-Follow `shared/notion-rules.md` and `shared/campaign-structure.md`.
+Follow `shared/notion-rules.md` (including "Review before writing") and `shared/campaign-structure.md`.
 
-## Steps
+## Draft (no writes)
 
 1. Reread `Session NN`, the Hub, and Secrets if they are no longer in context. **Do not edit `Session NN`.**
 2. Reconcile every relevant item on `Session NN` into one category:
@@ -23,9 +23,15 @@ Follow `shared/notion-rules.md` and `shared/campaign-structure.md`.
    - Is there a thread you want to push or drop?
    - Any player requests or absences to plan around?
 4. Draft with `templates/session-preparation.md`. Offer options, not a fixed sequence. Do not decide player choices.
-5. Create `Session NN+1` under the same Arc as `Session NN`, titled like existing session pages. If the session ended an arc, ask which Arc it goes under.
-6. If `Session NN+1` already exists, add the new preparation below its existing content, and ask before replacing anything.
-7. Verify and log.
+5. Plan the location: `Session NN+1` under the same Arc as `Session NN`, titled like existing session pages. If the session ended an arc, ask which Arc it goes under. If `Session NN+1` already exists, plan to add below its existing content.
+
+## Review
+
+6. Show the full page content and location in `templates/change-review.md` format. Wait for `APPLY`.
+
+## Apply
+
+7. Create or update the page with the approved content. Verify and log.
 
 ## Do not
 

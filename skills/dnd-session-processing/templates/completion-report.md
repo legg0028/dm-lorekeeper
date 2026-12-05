@@ -1,6 +1,7 @@
 # Completion Report - Session [NN]
 
 **Summary approval:** [`SUMMARY FINAL` received in this conversation: yes / no]  
+**Change approvals:** [Stage: APPLY all / APPLY some (items) / SKIP]  
 **Summary page:** [Link] at `STRIKE - Campaign One > Arc XX > Session NN > Session NN - summary` - [Verified / Not verified]  
 **Next session page:** [Link] at `STRIKE - Campaign One > Arc XX > Session NN+1` - [Verified / Not verified / Not created, reason]
 

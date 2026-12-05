@@ -1,24 +1,21 @@
-# Proposed Change Review
+# Stage N - Proposed changes
 
-Use this format when the user asks to review proposed changes before editing, or when clarifying a material ambiguity. Otherwise, apply scoped changes directly after `SUMMARY FINAL` and report them after verification.
+Show this before any Notion write in stages 5 to 10. Number items `N.1`, `N.2`, and so on. Write nothing until the user replies `APPLY` (see "Review before writing" in `shared/notion-rules.md`).
 
-## Edit to an existing page
+**Pages this stage will change:** [count] | **New pages:** [count] | **Items:** [count]
 
-### [Target page](Notion link) - [section/block/property]
+## N.1 Edit: [Target page](Notion link) - [section/block/property]
 
 | Existing | Proposed |
 |---|---|
-| [Current text or “No existing content”] | [Exact replacement or addition] |
+| [Current text, or "No existing content"] | [Exact replacement or addition, with links shown] |
 
-- **Reason:** [Why the approved session requires this change]
-- **Knowledge label:** [who knows: DM / party / PC name] + [how certain: fact / claim / rumour / theory / unresolved], or not applicable
-- **Decision needed:** Approve, reject, or amend this item before it is applied.
+- **Why:** [What in the approved summary, scene record, or conflict resolution requires this]
+- **Knowledge label:** [who knows: DM / Party / PC name] + [how certain: fact / claim / rumour / theory / unresolved], or not applicable
 
-For an insertion, show the insertion point and surrounding context. For an amendment, show the exact resulting text. Re-present amended text and wait for approval before applying it.
+For an insertion, show the insertion point and a line of surrounding text. For an amendment, show the exact resulting text.
 
-## New page
-
-### [Proposed title]
+## N.2 New page: [Proposed title]
 
 | Field | Proposed |
 |---|---|
@@ -26,6 +23,18 @@ For an insertion, show the insertion point and surrounding context. For an amend
 | Category | [NPC / Place / Organisation / House / Item, if applicable] |
 | Content | [Full proposed content, following comparable pages] |
 
-- **Reason:** [Why the approved session requires this page, and the duplicate search done]
-- **Knowledge label:** [who knows: DM / party / PC name] + [how certain: fact / claim / rumour / theory / unresolved], or not applicable
-- **Decision needed:** Approve, reject, or amend this page before it is created.
+- **Why:** [Why the approved session requires this page]
+- **Duplicate search:** [Names and aliases searched, and the result]
+- **Knowledge label:** [label], or not applicable
+
+## N.3 Index: `shared/linked-pages.md`
+
+- Add row: [exact title] - [link or "link after creation"] - [category]
+
+## Left out
+
+- [Item considered but not proposed, and why]
+
+---
+
+Reply `APPLY` for all, `APPLY N.1, N.3` for some, changes to revise, or `SKIP` for none.

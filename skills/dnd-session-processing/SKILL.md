@@ -26,16 +26,21 @@ Do not merge stages or skip ahead. Do not run a later stage's steps early becaus
 | 2 | Scene review | `stages/02-scene-review.md` | Scene map, transcript | One locked record per scene | Every scene locked |
 | 3 | Conflict check | `stages/03-conflict-check.md` | Locked scenes, Notion | Conflict list with resolutions, page inventory | All material conflicts resolved |
 | 4 | Session summary | `stages/04-session-summary.md` | Locked scenes, resolutions | Approved summary | User types `SUMMARY FINAL` |
-| 5 | Summary page | `stages/05-summary-page.md` | Approved summary | Saved Notion summary page | Page verified |
-| 6 | Entity pages | `stages/06-entity-pages.md` | Approved summary | PC, NPC, location, faction updates | Changes verified |
-| 7 | DM Hub | `stages/07-dm-hub.md` | Approved summary, stage 6 log | Hub updates | Changes verified |
-| 8 | DM Secrets | `stages/08-dm-secrets.md` | Approved summary, DM-only list | Secrets updates | Changes verified |
-| 9 | Player journals | `stages/09-player-journals.md` | Approved summary, private moments list, scene records | Journal entries | Changes verified |
-| 10 | Next-session prep | `stages/10-next-session-prep.md` | Summary, updated Hub and Secrets, `Session NN` | `Session NN+1` page | Page verified |
+| 5 | Summary page | `stages/05-summary-page.md` | Approved summary | Saved Notion summary page | `APPLY`, then page verified |
+| 6 | Entity pages | `stages/06-entity-pages.md` | Approved summary | PC, NPC, Place, Organisation, House, Item updates | `APPLY`, then changes verified |
+| 7 | DM Hub | `stages/07-dm-hub.md` | Approved summary, stage 6 log | Hub updates | `APPLY`, then changes verified |
+| 8 | DM Secrets | `stages/08-dm-secrets.md` | Approved summary, DM-only list | Secrets updates | `APPLY`, then changes verified |
+| 9 | Player journals | `stages/09-player-journals.md` | Approved summary, private moments list, scene records | Journal entries | `APPLY`, then changes verified |
+| 10 | Next-session prep | `stages/10-next-session-prep.md` | Summary, updated Hub and Secrets, `Session NN` | `Session NN+1` page | `APPLY`, then page verified |
 
 Stages 1 to 4 are conversation only. **No Notion writes before `SUMMARY FINAL`.** Reading Notion is allowed from stage 3 onward.
 
-After `SUMMARY FINAL`, stages 5 to 10 are authorised without per-item approval, unless the user asks for review-only or a narrower scope. Still stop and ask when a target, meaning, or knowledge scope is unclear.
+`SUMMARY FINAL` approves the summary only. It does **not** approve any Notion change. Each of stages 5 to 10 works in two halves:
+
+1. **Draft and review.** Read the target pages, draft every change for that stage, and show them to the user in `templates/change-review.md` format. Write nothing.
+2. **Apply.** Only after the user replies `APPLY` (see "Review before writing" in `shared/notion-rules.md`), make exactly the approved changes, verify them, and log them.
+
+Also stop and ask when a target, meaning, or knowledge label is unclear.
 
 ## Starting and resuming
 
