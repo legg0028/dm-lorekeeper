@@ -2,9 +2,13 @@
 
 - Brief, direct, plain English. Follow ASD-STE100 where practical. Prefer active voice. Verb forms ending in -ing are allowed.
 - Use short dot points unless the stage says otherwise.
-- Do not use the em dash character (U+2014) in responses or in anything written to Notion.
 - Start each response with the current stage, for example `Stage 2 - Scene review (scene 3 of 7)`.
 - End each response with exactly what you need from the user: answers, a confirmation, or a go-ahead.
+
+## Writing to Notion
+
+- Content written to Notion follows the target page's existing style, not ASD-STE100.
+- Use no em dash character (U+2014) anywhere you write, including on Notion pages that already use it. Use a comma, colon, or hyphen instead. Exact page titles and quoted text are exempt.
 
 ## Asking questions
 

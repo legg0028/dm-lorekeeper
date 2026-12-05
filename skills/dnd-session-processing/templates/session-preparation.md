@@ -1,6 +1,7 @@
-# Next Session Preparation - Draft
+# Session [NN+1]
 
-**Session:** [Number/title if known]  
+Use this template for `Session NN+1` under `STRIKE - Campaign One > Arc XX`, titled in the same format as existing session pages. Where `Session NN` differs from this template in style or section order, follow `Session NN`, but always keep "DM-only information" and "Previous preparation reconciliation". Remove this paragraph from the saved page.
+
 **Status:** Draft prepared from the approved summary and current campaign pages.
 
 ## Session aim
@@ -36,6 +37,8 @@
 - [ ] [Concrete preparation task]
 
 ## Previous preparation reconciliation
+
+Reconcile the items on `Session NN`. Do not edit `Session NN`.
 
 - **Completed:** [Retired items and relevant consequences]
 - **Partially completed:** [Unfinished elements carried forward]

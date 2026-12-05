@@ -1,6 +1,6 @@
 ---
 name: dnd-session-processing
-description: Turn a D&D session transcript into a scene-by-scene record, an approved session summary, and targeted Notion campaign updates (summary page, entity pages, DM Hub, DM Secrets, player journals, next-session prep). Use when the user shares a session transcript or summary, or asks to resume any stage of session processing.
+description: D&D session processing for the STRIKE campaign in Notion. Turn a session transcript into a scene-by-scene record, an approved session summary, and targeted Notion campaign updates (summary page, entity pages, DM Hub, DM Secrets, player journals, next-session prep). Use when the user shares a session transcript or summary, or asks to resume any stage of session processing.
 metadata:
   short-description: Process D&D sessions scene by scene, then update Notion
 ---
@@ -30,8 +30,8 @@ Do not merge stages or skip ahead. Do not run a later stage's steps early becaus
 | 6 | Entity pages | `stages/06-entity-pages.md` | Approved summary | PC, NPC, location, faction updates | Changes verified |
 | 7 | DM Hub | `stages/07-dm-hub.md` | Approved summary, stage 6 log | Hub updates | Changes verified |
 | 8 | DM Secrets | `stages/08-dm-secrets.md` | Approved summary, DM-only list | Secrets updates | Changes verified |
-| 9 | Player journals | `stages/09-player-journals.md` | Approved summary, scene records | Journal entries | Changes verified |
-| 10 | Next-session prep | `stages/10-next-session-prep.md` | Summary, updated Hub and Secrets, prior prep | New prep page | Page verified |
+| 9 | Player journals | `stages/09-player-journals.md` | Approved summary, private moments list, scene records | Journal entries | Changes verified |
+| 10 | Next-session prep | `stages/10-next-session-prep.md` | Summary, updated Hub and Secrets, `Session NN` | `Session NN+1` page | Page verified |
 
 Stages 1 to 4 are conversation only. **No Notion writes before `SUMMARY FINAL`.** Reading Notion is allowed from stage 3 onward.
 
@@ -41,7 +41,7 @@ After `SUMMARY FINAL`, stages 5 to 10 are authorised without per-item approval, 
 
 - New transcript: start at stage 1.
 - User names a stage ("just do journals for session 9"): start there. Check that the stage's "Needs" exist. If a need is missing, say which one and ask the user to supply it or run the earlier stage.
-- User gives an existing summary and says it is final: start at stage 3 (conflict check), then go to stage 5 if no conflicts change it.
+- User gives an existing summary: start at stage 3 (conflict check), then stage 4. It still needs `SUMMARY FINAL` in this conversation before stage 5.
 - User gives an existing summary that is not final, with a transcript: start at stage 1 and treat the summary as a hint, not a source.
 
 ## Working files
@@ -65,10 +65,12 @@ When a stage starts, read the working files it needs instead of re-deriving them
 - Follow `shared/style.md` for how to write responses.
 - Follow `shared/knowledge-categories.md` whenever you record a fact.
 - Follow `shared/notion-rules.md` whenever you read or write Notion.
+- Follow `shared/campaign-structure.md` for page hierarchy, entity types, and page visibility.
+- Use `shared/linked-pages.md` to find pages and to link mentions.
 - The transcript and the user's answers are the only sources for what happened in the session. Campaign pages are for checking, never for adding events.
 - The user's explicit correction is authoritative for the detail it corrects, and only that detail.
 - Ask questions. When unsure about what happened, the order of events, who did what, or whether something matters, ask rather than guess. A wrong confident record is worse than a question.
 
 ## Final report
 
-After the last stage you run, give the report in `templates/change-log.md` ("Completion report" section).
+After the last stage you run, give the report in `templates/completion-report.md`, built from the change log, so the user can review the updates in Notion activity.

@@ -13,10 +13,11 @@ Work through scenes in map order. For each scene:
 1. **Draft.** Reread that part of the transcript. Fill in `templates/scene-record.md`:
    - Setting: where, when, who.
    - Beats: what happened, in order, as short numbered points. One action or outcome per point. Say who did it.
-   - Discoveries: each with source and knowledge tag (`shared/knowledge-categories.md`).
+   - Discoveries: each with source and knowledge label (`shared/knowledge-categories.md`).
    - Decisions, promises, and changes in relationships, resources, health, or status.
    - Open threads raised or closed.
-   - DM-only or private moments, flagged for later.
+   - DM-only facts, flagged for DM Secrets.
+   - Private moments: anything one PC learned or did that the rest of the party did not witness, with the PC's name. These go to that PC's journal only.
    - Leave out empty sections.
    Scale the detail to the importance the user gave the scene in stage 1. A minor scene can be two or three beats.
 2. **Ask.** Show the draft, then ask 3 to 6 numbered questions about this scene only. Use the question bank below. Put the most important question first.

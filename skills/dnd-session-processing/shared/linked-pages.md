@@ -1,21 +1,58 @@
 # Campaign pages to link
 
-Use this reference as the canonical page lookup list. During session processing, add clear, relevant links in pages created or updated as part of the workflow. Do not scan unrelated pages for mentions. Perform a full mention-linking pass only when the user requests link work.
+Use this reference as the canonical page lookup list. This file is the only source for the index update rules and the linking rules. Other skill files point here.
 
-When you create a qualifying NPC, location, or faction page, add its exact title, canonical Notion link, and category to the appropriate section in this file. Use an existing category label, such as NPC, Place, or Organisation. Check for duplicates first and preserve the existing order and format.
+## Index update rules
 
-Update this index only after the session summary is marked `SUMMARY FINAL`. Add verified existing NPC, location, or faction pages missing from the index, and add qualifying new entity pages after creation. Include each exact title, canonical Notion link, and existing category label.
+
+- **What to add:**
+  - Pages read or linked during this workflow that are missing from the index and have a Category of NPC, Place, Organisation, House, PC, or Item.
+  - New entity pages, after creation.
+  - The new `Session NN - summary` page, after stage 5, in the navigation table.
+  - `Session NN` pages and new Arc pages, when read or created, in the navigation table.
+- **How:** include the exact title, canonical Notion link, and category (or use, for the navigation table). Use the page's `Category` property value. Check for duplicates first. Insert each row alphabetically within its table, or in session order in the navigation table.
+- Do not search the database for missing pages. Add only pages met during this workflow.
+- If this file cannot be written, list the proposed rows in the completion report.
 
 ## Linking rules
 
+
+- **Normal session processing:** link every clear mention in the blocks you add or edit, and in all of any page you create. Do not link in other blocks of existing pages.
+- **Link format:** In this campaign, a user request for a “page mention” means an embedded Markdown page link, `[visible text](canonical Notion URL)`, matching the existing player journals. Example: `[Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21)`. Do not use Notion `<mention>` objects/tags for these links; the user distinguishes those as inline mentions. If the user explicitly specifies another link representation, follow that request.
+- **Link placement and default:** Link each clear page reference in the prose where it appears. Do not collect links under a separate “Related pages” heading. This applies automatically to every session-processing run, including every player-journal entry; do not wait for a separate linking request.
+- **Full link audit:** only when the user requests link work. Link every clear mention on the pages the user names.
 - Match the context to the listed page; a similar name alone is not enough.
-- Link named characters, player characters, locations, organisations, items, events, and campaign records when the page is clearly the intended reference.
+- Link named NPCs, PCs, Places, Organisations, Houses, Items, events, and campaign records when the page is clearly the intended reference.
 - Preserve the text and formatting around each link. Do not add facts or change knowledge boundaries while adding links.
-- If a page is missing from this list, search only the main Campaign Database and verify the result before linking. Never use the backup database or guess between ambiguous matches.
+- On player-visible pages, link only player-visible pages (`shared/campaign-structure.md`, "Page visibility").
+- If a page is missing from this list, search for it and check its parent as "Access" in `shared/notion-rules.md` describes before linking. When two pages could match, leave the text unlinked.
 - Do not create a page solely to have something to link. Leave the text unlinked if no canonical page exists.
+- Verify every link change using the safe link pass below.
+
+## Safe link pass
+
+
+- Start from a fresh read. Record the visible text and existing linked or mentioned ranges in each block you will edit.
+- Resolve every clear candidate against the canonical index or a targeted page search, using context as well as the name. Plan all target ranges against the original visible text before editing.
+- Make the planned ranges non-overlapping. If candidate labels overlap, choose the longest context-supported canonical label. If the choice is still ambiguous, leave the text unlinked. Do not add a link inside an existing link or mention.
+- Apply the resolved ranges in one pass from the original text. If the editing tool requires separate range operations, apply them from right to left. Use each exact original substring as its display text; preserve all visible text, punctuation, spacing, capitalization, and surrounding formatting.
+- After editing, fetch the blocks again. Confirm that their visible text exactly matches the baseline, every new link has a valid target to the intended canonical page, and there are no malformed, nested, or overlapping links. Scan the same visible text for remaining clear, eligible unlinked mentions; ambiguous mentions may remain plain.
+- Do not move to the next journal until these checks pass. If a check fails, stop on the current journal and report the discrepancy. Do not retry blindly.
+
+## Player characters
+
+| PC profile | Player journal |
+|---|---|
+| [Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21) | [Estarossa - Player Journal](https://app.notion.com/p/41722957adfb81a18a3fc7b04e514e20) |
+| [Lia Wrenn](https://app.notion.com/p/30722957adfb800e884bdcda607c8ff1) | [Lia Wrenn - Player Journal](https://app.notion.com/p/41722957adfb814a90b1f2505fb67fbe) |
+| [Saerith](https://app.notion.com/p/35322957adfb80efb076c503a5363ab8) | [Saerith - Player Journal](https://app.notion.com/p/41822957adfb8160bb8dd56ebc6f2ab0) |
+| [Crubak](https://app.notion.com/p/30822957adfb80b691d7f4b1124b714b) | [Crubak - Player Journal](https://app.notion.com/p/41722957adfb819d9001e1432f764062) |
+| [Sawney Loudhorn](https://app.notion.com/p/35422957adfb80598836d85fff9b18a6) | [Sawney - Player Journal](https://app.notion.com/p/41822957adfb81a7984dd447638ad316) |
 
 ## Campaign navigation and session records
 
+
+Session pages follow `STRIKE - Campaign One > Arc XX > Session NN > Session NN - summary`. A `Session NN` page is the preparation page for that session. Use labels: Arc page, Session page (preparation), Session summary.
 | Page | Use |
 |---|---|
 | [🧭 DM Hub – Under The Inn](https://app.notion.com/p/41622957adfb81c9a7d3cd316c7fdbc7) | Campaign overview |
@@ -30,12 +67,14 @@ Update this index only after the session summary is marked `SUMMARY FINAL`. Add 
 | [Session 06 - summary](https://app.notion.com/p/40f22957adfb802e8b7afccb63062b8b) | Session summary |
 | [Session 07 - summary](https://app.notion.com/p/41722957adfb8077a7acd2403ef32838) | Session summary |
 | [Session 08 - summary](https://app.notion.com/p/41d22957adfb808c8a21ddb04998ac48) | Session summary |
-
+| [Session 09](https://app.notion.com/p/41f22957adfb8194b293deef7b2752cf) | Session page (preparation) |
+| [Session 09 - summary](https://app.notion.com/p/42522957adfb81958603ea62d49a13a7) | Session summary |
+| [Session 10](https://app.notion.com/p/42522957adfb811ea0ebc04c85d0fe75) | Session page (preparation) |
 ## Main Campaign Database pages
 
-The following entries were read from the main Campaign Database. Link the page whenever the corresponding entry is clearly referenced.
-
+The following entries were read from the main Campaign Database. Link a page when it is clearly referenced and the "Linking rules" allow.
 | Page | Category |
+
 |---|---|
 | [Abramas](https://app.notion.com/p/41722957adfb819585eae6994ea630c9) | NPC |
 | [Adventurers’ Guild](https://app.notion.com/p/641fc9011550416c93068ef1216630bb) | Organisation |
@@ -83,7 +122,7 @@ The following entries were read from the main Campaign Database. Link the page w
 | [Ember Pens](https://app.notion.com/p/41422957adfb8123b78bcee38f11ddcd) | Place |
 | [Eshbis ‘The Wise’](https://app.notion.com/p/1ba615a6a97f436b8ca80e4ba4f6453a) | NPC |
 | [Eshbis' Eight](https://app.notion.com/p/41422957adfb8144b3cbf7f996922f7e) | Organisation |
-| [Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21) | Uncategorised |
+| [Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21) | PC |
 | [Estarossa - Player Journal](https://app.notion.com/p/41722957adfb81a18a3fc7b04e514e20) | Uncategorised |
 | [Execution hole](https://app.notion.com/p/16722957adfb817f8c32c17fb8f80df9) | Uncategorised |
 | [Farid Vashir](https://app.notion.com/p/41422957adfb8146b71ad9133590f095) | NPC |
@@ -103,6 +142,7 @@ The following entries were read from the main Campaign Database. Link the page w
 | [House Nahl](https://app.notion.com/p/40f22957adfb80cba61df0b506111b0a) | House |
 | [House Sorek](https://app.notion.com/p/40f22957adfb80da93a6f26d53d6c364) | House |
 | [House Talren](https://app.notion.com/p/40f22957adfb80178d88eebc4bb8e93a) | House |
+| [Ilyra Venn](https://app.notion.com/p/42522957adfb8182b6c1c1ed0511b06b) | NPC |
 | [House Vashir](https://app.notion.com/p/40f22957adfb804e9c1bf13ccfa0e99d) | House |
 | [Hullabeck](https://app.notion.com/p/31032631193f451aad940ebfb3b9a838) | Place |
 | [Hunters’ Chapter](https://app.notion.com/p/05172501032045a8bda351a6b6d1a117) | Organisation |
@@ -121,7 +161,7 @@ The following entries were read from the main Campaign Database. Link the page w
 | [Kia](https://app.notion.com/p/38022957adfb80829930d73384cccd21) | NPC |
 | [Kitchen](https://app.notion.com/p/1f622957adfb80569578dbd9aab31b9e) | Place |
 | [Lake Miwahfra](https://app.notion.com/p/40f22957adfb8068a24cf6636f7a105f) | Place |
-| [Lia Wrenn](https://app.notion.com/p/30722957adfb800e884bdcda607c8ff1) | Uncategorised |
+| [Lia Wrenn](https://app.notion.com/p/30722957adfb800e884bdcda607c8ff1) | PC |
 | [Lia Wrenn - Player Journal](https://app.notion.com/p/41722957adfb814a90b1f2505fb67fbe) | Uncategorised |
 | [Library](https://app.notion.com/p/1f622957adfb8097ba50ca653031f82c) | Place |
 | [Library of Judgement](https://app.notion.com/p/41122957adfb809bbb72d47269fb98e6) | Place |
@@ -162,14 +202,14 @@ The following entries were read from the main Campaign Database. Link the page w
 | [Rue “Dustbeard” Talren](https://app.notion.com/p/41422957adfb816ea801d8f1f1cdf6d4) | NPC |
 | [Rulers’ Chapter](https://app.notion.com/p/e08685e156424405983301e5f0206b2c) | Organisation |
 | [Sabra Lanternkeeper](https://app.notion.com/p/41422957adfb81758070c7b9452280bc) | NPC |
-| [Saerith](https://app.notion.com/p/35322957adfb80efb076c503a5363ab8) | Uncategorised |
+| [Saerith](https://app.notion.com/p/35322957adfb80efb076c503a5363ab8) | PC |
 | [Saerith - Player Journal](https://app.notion.com/p/41822957adfb8160bb8dd56ebc6f2ab0) | Uncategorised |
 | [Sahir](https://app.notion.com/p/41422957adfb81249c03ca6f0bb78387) | NPC |
 | [Saltmarsh Village](https://app.notion.com/p/fbbe1a0549b34d038f9cfdfbfd7490e3) | Place |
 | [Saltvein Ravine](https://app.notion.com/p/41422957adfb814594a8f7c136c07475) | Place |
 | [Sanctuary](https://app.notion.com/p/fcab4e32db8a47f8a55bc34b2e309b73) | Place |
 | [Sandstrider Tribe](https://app.notion.com/p/bf091c50ca3f4ae38afc1685660850dc) | Organisation |
-| [Sawney Loudhorn](https://app.notion.com/p/35422957adfb80598836d85fff9b18a6) | Uncategorised |
+| [Sawney Loudhorn](https://app.notion.com/p/35422957adfb80598836d85fff9b18a6) | PC |
 | [Sawney - Player Journal](https://app.notion.com/p/41822957adfb81a7984dd447638ad316) | Uncategorised |
 | [Saxi Zion](https://app.notion.com/p/88e7dc54910b43e39f3c9fadf7c96ecb) | NPC |
 | [Scribble Hardback](https://app.notion.com/p/098eb0082c0748c7a93396fc2a61d86e) | NPC |
@@ -258,4 +298,3 @@ The following entries were read from the main Campaign Database. Link the page w
 | [Zhevi Smallstorm](https://app.notion.com/p/1ed22957adfb8021a1caf8f32e353a7b) | NPC |
 | [Zion Farm](https://app.notion.com/p/9dc21eb15a394cccba1ec6402ebdc1e2) | Place |
 | [“Lucky” Hesh](https://app.notion.com/p/41422957adfb81ccb410ee5f38654f96) | NPC |
-

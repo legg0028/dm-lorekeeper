@@ -3,3 +3,5 @@ venv/
 chromadb/
 __pycache__/
 *.pyc
+# Skill test-run working files (transcripts, drafts)
+test-runs/session-*/

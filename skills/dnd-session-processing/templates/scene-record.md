@@ -10,7 +10,7 @@
 
 ## Discoveries
 
-- [What was learned] - source: [who/what] - tag: [Party / Char: name / Claim: source / Rumour / Theory / Unresolved]
+- [What was learned] - source: [who/what] - label: [who knows] + [how certain]
 
 ## Decisions and changes
 
@@ -21,9 +21,13 @@
 - Opened: [thread]
 - Closed: [thread]
 
-## DM-only and private
+## DM-only
 
-- [Item] - tag: [DM-only / Char: name]
+- [Item]
+
+## Private moments
+
+- [PC]: [what they learned or did that the party did not witness]
 
 ## Notes from review
 

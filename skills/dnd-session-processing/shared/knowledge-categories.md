@@ -1,17 +1,29 @@
-# Knowledge categories
+# Knowledge labels
 
-Tag every discovery, claim, or secret with one category. Never promote a lower-certainty category to a higher one because it was repeated.
+Label every discovery, claim, or secret on two scales.
 
-| Tag | Meaning |
+**Who knows**
+
+| Label | Meaning |
 |---|---|
-| `DM-only` | True in the setting, unknown to the players and characters |
+| `DM` | Only the DM |
 | `Party` | The party learned it together |
-| `Char: <name>` | Only that character learned it |
-| `Claim: <source>` | Someone said it; truth not established |
-| `Rumour` | Second-hand, unconfirmed |
-| `Theory` | An inference or hypothesis by a player or NPC |
-| `Unresolved` | An open question with no established answer |
+| `<PC name>` | Only that character |
 
-- Storage location does not set the category. DM Secrets can hold party knowledge if it is labelled.
-- A character's private discovery stays with that character. Do not copy it to other journals or to party knowledge.
-- When a scene shows a category change (for example a rumour confirmed), record the change and its source.
+**How certain**
+
+| Label | Meaning |
+|---|---|
+| `fact` | Established |
+| `claim: <source>` | A named source said it |
+| `rumour` | Second-hand, no reliable source |
+| `theory` | An inference by a player or NPC |
+| `unresolved` | An open question |
+
+Write labels as `who + certainty`, for example `Party + rumour` or `Kael + claim: the innkeeper`.
+
+- A rumour the party heard is `Party + rumour`. If the DM knows it is true, that is also `DM + fact`, recorded in DM Secrets.
+- Repetition never raises certainty. Only the transcript or the user confirms a claim, rumour, or theory.
+- A private moment is anything one PC learned or did that the rest of the party did not witness. It stays with that PC. Do not copy it to other journals, the summary, or party knowledge.
+- Storage location does not set the label. When a page records knowledge outside its usual readers, such as party knowledge in DM Secrets, state the label.
+- When a scene changes a label (for example a rumour confirmed), record the change and its source.

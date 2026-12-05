@@ -1,6 +1,7 @@
 # Session NN - [Title]
 
-**Date:** [date or unknown] | **Present:** [characters] | **Status:** Draft / SUMMARY FINAL
+**Session:** NN | **Arc:** XX | **Date:** [date or unknown] | **Status:** Draft / SUMMARY FINAL
+**Present:** [PCs] | **Absent:** [PCs] | **Had a private moment:** [PC names only]
 
 ## Scenes
 
@@ -14,7 +15,7 @@
 
 ## Key discoveries
 
-- [Item] - source: [who] - tag: [category]
+- [Item] - source: [who] - label: [who knows] + [how certain]
 
 ## Character moments and decisions
 
@@ -24,8 +25,16 @@
 
 - [Thread]
 
-## DM-only (not for player-facing pages)
+---
+
+Everything below this line is not saved to the summary page.
+
+## DM-only (for DM Secrets, stage 8)
 
 - [Item]
+
+## Private moments (for player journals, stage 9)
+
+- [PC]: [details]
 
 Leave out any empty section. Leave out incidental detail that does not help continuity.

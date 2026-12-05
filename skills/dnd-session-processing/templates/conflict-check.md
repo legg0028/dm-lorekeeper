@@ -2,11 +2,7 @@
 
 ## Page inventory
 
-| Page | Link | Why |
-|---|---|---|
-| [Title] | [URL] | [Fact check / target for stage N / format reference] |
-
-**Likely new pages:** [Name - type - reason, or none]
+[Paste the inventory shown to the user, in `templates/page-inventory.md` format.]
 
 ## Conflicts
 
