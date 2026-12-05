@@ -4,6 +4,12 @@
 
 [Paste the inventory shown to the user, in `templates/page-inventory.md` format.]
 
+## References from the user
+
+| Name | Page given | Parent check | Add to index in stage 6? |
+|---|---|---|---|
+| [Name] | [Link, or "none", or "covered by <page>"] | [Main / failed] | [Yes / No] |
+
 ## Conflicts
 
 | # | Fact | Scene says | Page says | Resolution |
