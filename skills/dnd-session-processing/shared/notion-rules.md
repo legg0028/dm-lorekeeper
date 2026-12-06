@@ -43,12 +43,17 @@ These rules apply to every stage that reads or writes Notion. Stage files add ru
 The user wants ordinary hyperlinks: plain text that is linked. They do **not** want Notion page mentions (the ones that show the page icon before the name). This has gone wrong many times, so check it every time.
 
 - **This overrides the Notion tool's default.** The Notion create and update tools say to use native mentions by default, and plain Markdown links only "when the user requests a plain link". The user requests plain links for every link in this skill. This rule is that request.
+- **Always pass `preserve_internal_links: true`.** Without it, Notion turns every `[text](notion URL)` into a mention and replaces the visible text with the page title (for example "Threadstone" became "Deep Thread Mine"). Set it on:
+  - every page object in `notion-create-pages` (inside `pages: [{ ..., preserve_internal_links: true }]`), and
+  - every `notion-update-page` call that adds or changes text containing a link.
+  This was tested in Session 10: the create without it gave mentions; the updates with it kept hyperlinks.
+- **If links still come back as mentions after a create,** fix them with `notion-update-page` `update_content` and `preserve_internal_links: true`, replacing each mention with the approved `[text](url)` from the review. This is part of applying the approved item, not a new change.
 - **Write every link to a Notion page as a Markdown link:** `[visible text](https://app.notion.com/p/<page id>)`. Example: `[Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21)`.
-- **Never write a mention.** Do not use `<mention-page>`, `<mention-database>`, or any other `<mention-...>` tag. Do not use `@` mentions. Do not paste a bare Notion URL on its own, because Notion turns it into a mention.
+- **Never write a mention.** Do not use `<mention>`, `<mention-page>`, `<mention-database>`, or any other mention tag. Do not use `@` mentions. Do not paste a bare Notion URL on its own, because Notion turns it into a mention.
 - **Do not copy what a fetch shows.** When you read a page, existing links may come back as `<mention-page url="...">Title</mention-page>`. That is how the tool shows some links. It is not the format to write. Convert to `[Title](url)` in every draft and every write.
 - **Leave existing mentions alone.** Do not convert mentions that are already on a page unless the user asks. Only the text you add must use hyperlinks.
 - **Show the raw link in the review.** In `templates/change-review.md`, write links as `[text](url)` so the user can see they are hyperlinks.
-- **Check after writing.** In the verification read, look at every link you added. If any came back as a `<mention-...>` tag, or shows as a mention, stop. Tell the user which links were affected and what you sent. Do not retry until the user says how to proceed.
+- **Check after writing.** In the verification read, look at every link you added. A fetch shows a mention as `<mention url="...">` or `<mention-page ...>`. If any link came back that way, or its visible text changed, fix it once as above, then read again. If it is still wrong, stop and tell the user which links are affected.
 
 ## Review before writing
 

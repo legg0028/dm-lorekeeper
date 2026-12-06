@@ -70,6 +70,7 @@ Session pages follow `STRIKE - Campaign One > Arc XX > Session NN > Session NN -
 | [Session 09](https://app.notion.com/p/41f22957adfb8194b293deef7b2752cf) | Session page (preparation) |
 | [Session 09 - summary](https://app.notion.com/p/42522957adfb81958603ea62d49a13a7) | Session summary |
 | [Session 10](https://app.notion.com/p/42522957adfb811ea0ebc04c85d0fe75) | Session page (preparation) |
+| [Session 10 - summary](https://app.notion.com/p/42e22957adfb81f387dbd6db39da024e) | Session summary |
 ## Main Campaign Database pages
 
 The following entries were read from the main Campaign Database. Link a page when it is clearly referenced and the "Linking rules" allow.
