@@ -1,6 +1,6 @@
-# Session [NN+1]
+# Prep scene parts
 
-Use this template for `Session NN+1` under `STRIKE - Campaign One > Arc XX`, titled in the same format as existing session pages. Where `Session NN` differs from this template in style or section order, follow `Session NN`, but always keep "DM-only information" and "Previous preparation reconciliation". Remove this paragraph from the saved page.
+Stage 10 makes `Session NN+1` by duplicating `Session NN`, so the page's format comes from `Session NN`. Write new scenes in the same format as the existing scenes on that page. Use the parts below only where the page has no example to follow. Do not add these as whole new sections to the page.
 
 **Status:** Draft prepared from the approved summary and current campaign pages.
 
@@ -35,13 +35,3 @@ Use this template for `Session NN+1` under `STRIKE - Campaign One > Arc XX`, tit
 ## Preparation checklist
 
 - [ ] [Concrete preparation task]
-
-## Previous preparation reconciliation
-
-Reconcile the items on `Session NN`. Do not edit `Session NN`.
-
-- **Completed:** [Retired items and relevant consequences]
-- **Partially completed:** [Unfinished elements carried forward]
-- **Not reached:** [Relevant items carried forward]
-- **Invalidated:** [Retired items and explanation/consequences]
-- **New development:** [Items considered from the approved session]

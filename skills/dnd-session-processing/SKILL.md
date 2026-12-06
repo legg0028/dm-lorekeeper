@@ -31,7 +31,7 @@ Do not merge stages or skip ahead. Do not run a later stage's steps early becaus
 | 7 | DM Hub | `stages/07-dm-hub.md` | Approved summary, stage 6 log | Hub updates | `APPLY`, then changes verified |
 | 8 | DM Secrets | `stages/08-dm-secrets.md` | Approved summary, DM-only list | Secrets updates | `APPLY`, then changes verified |
 | 9 | Player journals | `stages/09-player-journals.md` | Approved summary, private moments list, scene records | Journal entries | `APPLY`, then changes verified |
-| 10 | Next-session prep | `stages/10-next-session-prep.md` | Summary, updated Hub and Secrets, `Session NN` | `Session NN+1` page | `APPLY`, then page verified |
+| 10 | Next-session prep | `stages/10-next-session-prep.md` | Summary, locked scenes, `Session NN` | `Session NN+1` (copy of `Session NN`, resolved scenes removed, new scenes added) | `APPLY`, then page verified |
 
 Stages 1 to 4 are conversation only. **No Notion writes before `SUMMARY FINAL`.** Reading Notion is allowed from stage 3 onward.
 
