@@ -33,9 +33,21 @@ These rules apply to every stage that reads or writes Notion. Stage files add ru
 - Before creating a page, search for an existing one, including likely aliases.
 - Do not add duplicate lore. If the information exists, amend it in place.
 - Do not add "Related pages" sections. Link pages inline in the prose, following "Linking rules" in `shared/linked-pages.md`.
+- Every link is a hyperlink, never a Notion mention. See "Links: hyperlinks, never mentions" below.
 - Plan all prose and links for one page together. Send the independent replacements for that page in one update call when supported.
 - If a target, a meaning, or who knows something is unclear, ask before changing that item. Block only that item and continue with independent ones.
 - Respect any narrower instruction, such as limiting work to named pages or asking for a proposal only.
+
+## Links: hyperlinks, never mentions
+
+The user wants ordinary hyperlinks: plain text that is linked. They do **not** want Notion page mentions (the ones that show the page icon before the name). This has gone wrong many times, so check it every time.
+
+- **Write every link to a Notion page as a Markdown link:** `[visible text](https://app.notion.com/p/<page id>)`. Example: `[Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21)`.
+- **Never write a mention.** Do not use `<mention-page>`, `<mention-database>`, or any other `<mention-...>` tag. Do not use `@` mentions. Do not paste a bare Notion URL on its own, because Notion turns it into a mention.
+- **Do not copy what a fetch shows.** When you read a page, existing links may come back as `<mention-page url="...">Title</mention-page>`. That is how the tool shows some links. It is not the format to write. Convert to `[Title](url)` in every draft and every write.
+- **Leave existing mentions alone.** Do not convert mentions that are already on a page unless the user asks. Only the text you add must use hyperlinks.
+- **Show the raw link in the review.** In `templates/change-review.md`, write links as `[text](url)` so the user can see they are hyperlinks.
+- **Check after writing.** In the verification read, look at every link you added. If any came back as a `<mention-...>` tag, or shows as a mention, stop. Tell the user which links were affected and what you sent. Do not retry until the user says how to proceed.
 
 ## Review before writing
 
@@ -58,6 +70,7 @@ Dependent items: if an item depends on an earlier stage's item the user rejected
 ## Verifying
 
 - After your last edit to a page in a stage, reread the page or edited blocks once. Confirm every intended change persisted and nearby content is intact.
+- Confirm every link you added is a hyperlink, not a mention ("Links: hyperlinks, never mentions").
 - Append every change to the change log (`templates/change-log.md`) with its verification status. Never report an unverified change as done.
 
 ## Failure handling

@@ -71,7 +71,8 @@ When a stage starts, read the working files it needs instead of re-deriving them
 - Follow `shared/knowledge-categories.md` whenever you record a fact.
 - Follow `shared/notion-rules.md` whenever you read or write Notion.
 - Follow `shared/campaign-structure.md` for page hierarchy, entity types, and page visibility.
-- Use `shared/linked-pages.md` to find pages and to link mentions.
+- Use `shared/linked-pages.md` to find pages and to link references to them.
+- Links to Notion pages are always hyperlinks `[text](url)`, never Notion mentions (`shared/notion-rules.md`, "Links: hyperlinks, never mentions").
 - The transcript and the user's answers are the only sources for what happened in the session. Campaign pages are for checking, never for adding events.
 - The user's explicit correction is authoritative for the detail it corrects, and only that detail.
 - Ask questions. When unsure about what happened, the order of events, who did what, or whether something matters, ask rather than guess. A wrong confident record is worse than a question.

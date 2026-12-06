@@ -17,10 +17,10 @@ Use this reference as the canonical page lookup list. This file is the only sour
 ## Linking rules
 
 
-- **Normal session processing:** link every clear mention in the blocks you add or edit, and in all of any page you create. Do not link in other blocks of existing pages.
-- **Link format:** In this campaign, a user request for a “page mention” means an embedded Markdown page link, `[visible text](canonical Notion URL)`, matching the existing player journals. Example: `[Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21)`. Do not use Notion `<mention>` objects/tags for these links; the user distinguishes those as inline mentions. If the user explicitly specifies another link representation, follow that request.
+- **Normal session processing:** link every clear reference to a page in the blocks you add or edit, and in all of any page you create. Do not link in other blocks of existing pages.
+- **Link format:** hyperlinks only, written `[visible text](canonical Notion URL)`. Never a Notion mention (`<mention-page>` or `@`). Full rule: "Links: hyperlinks, never mentions" in `shared/notion-rules.md`. If the user asks for a "page mention", they mean this kind of hyperlink.
 - **Link placement and default:** Link each clear page reference in the prose where it appears. Do not collect links under a separate “Related pages” heading. This applies automatically to every session-processing run, including every player-journal entry; do not wait for a separate linking request.
-- **Full link audit:** only when the user requests link work. Link every clear mention on the pages the user names.
+- **Full link audit:** only when the user requests link work. Link every clear reference to a page on the pages the user names.
 - Match the context to the listed page; a similar name alone is not enough.
 - Link named NPCs, PCs, Places, Organisations, Houses, Items, events, and campaign records when the page is clearly the intended reference.
 - Preserve the text and formatting around each link. Do not add facts or change knowledge boundaries while adding links.
@@ -36,7 +36,7 @@ Use this reference as the canonical page lookup list. This file is the only sour
 - Resolve every clear candidate against the canonical index or a targeted page search, using context as well as the name. Plan all target ranges against the original visible text before editing.
 - Make the planned ranges non-overlapping. If candidate labels overlap, choose the longest context-supported canonical label. If the choice is still ambiguous, leave the text unlinked. Do not add a link inside an existing link or mention.
 - Apply the resolved ranges in one pass from the original text. If the editing tool requires separate range operations, apply them from right to left. Use each exact original substring as its display text; preserve all visible text, punctuation, spacing, capitalization, and surrounding formatting.
-- After editing, fetch the blocks again. Confirm that their visible text exactly matches the baseline, every new link has a valid target to the intended canonical page, and there are no malformed, nested, or overlapping links. Scan the same visible text for remaining clear, eligible unlinked mentions; ambiguous mentions may remain plain.
+- After editing, fetch the blocks again. Confirm that their visible text exactly matches the baseline, every new link has a valid target to the intended canonical page and is a hyperlink, not a `<mention-...>` tag, and there are no malformed, nested, or overlapping links. Scan the same visible text for remaining clear, eligible unlinked references; ambiguous ones may remain plain.
 - Do not move to the next journal until these checks pass. If a check fails, stop on the current journal and report the discrepancy. Do not retry blindly.
 
 ## Player characters
