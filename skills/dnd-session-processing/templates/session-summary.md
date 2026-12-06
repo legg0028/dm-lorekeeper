@@ -13,17 +13,19 @@
 
 [...]
 
-## Key discoveries
-
-- [One plain sentence: what was learned, who knows it, and how sure it is.]
-
-## Character moments and decisions
-
-- [Character]: [decision or commitment]
-
 ## Open threads
 
-- [Thread]
+Each thread is a top-level point. Nest under it the discoveries and character moments that bear on it.
+
+- [Thread, as a short statement or question]
+  - [What was learned, in one plain sentence that says who knows it and how sure it is. No "Discovery:" prefix.]
+  - [Character]: [decision, commitment, or moment that bears on this thread]
+- [Next thread]
+  - [...]
+- **Resolved this session:** [Thread that closed]
+  - [The discovery or decision that closed it]
+- **Not tied to a thread:**
+  - [Discovery or character moment that matters but fits no thread]
 
 ---
 

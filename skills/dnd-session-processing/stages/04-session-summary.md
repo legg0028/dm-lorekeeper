@@ -11,7 +11,11 @@
 1. Build the summary **only** from the locked scene records and the user's resolutions. Add nothing new. If something seems missing, ask; do not fill it in.
 2. The summary page is player-visible, so it holds party knowledge only. For a private moment, the summary says only that it happened; the details go in the private moments list.
 3. Keep the scene structure. Each scene becomes a short section, in order, with its heading. Major scenes get more space; minor scenes get a line or two.
-4. Pull the cross-scene lists from the scene records: key discoveries (plain sentences, as in the scene records), character decisions, and open threads.
+4. Build the **Open threads** list from the scene records. There are no separate "Key discoveries" or "Character moments and decisions" sections.
+   - Each open thread is a top-level point.
+   - Nest each discovery (plain sentence, as in the scene records) and each character moment or decision under the thread it bears on. If one bears on two threads, put it under the main one only.
+   - Put threads that closed this session under "Resolved this session", with what closed them nested.
+   - Put anything that matters but fits no thread under "Not tied to a thread". Keep this short. If it grows long, ask whether a thread is missing.
 5. Below the summary, list:
    - **DM-only** (for DM Secrets, stage 8; not saved to the summary page).
    - **Private moments** (for player journals, stage 9; not saved to the summary page), each with the PC and the details.
