@@ -15,7 +15,7 @@ This stage is read-only. Follow `shared/notion-rules.md`.
    - DM Hub and DM Secrets.
    - Every PC profile and player journal in the "Player characters" table in `shared/linked-pages.md`.
    - NPC, Place, Organisation, House, and Item pages for every named entity in the scenes.
-   - For names with no page: a duplicate and alias search, and one comparable page of the same type to copy format from later.
+   - For names with no page: a duplicate and alias search, and one comparable page of the same type to copy format from later. Items are the exception: use `templates/item-page.md` (see `shared/campaign-structure.md`).
    List likely new pages in the second table.
 2. **Show the inventory.** Split anything your searches did not find into two groups:
    - **Expected missing:** pages a later stage creates anyway, such as `Session NN - summary` for the session just played or `Session NN+1`. Note these in one line. Do not ask about them.
@@ -24,7 +24,7 @@ This stage is read-only. Follow `shared/notion-rules.md`.
    - Paste a Notion link or exact page title.
    - Name a page that covers it (for example "the shop is a section on the Market District page").
    - Reply "none" if no page exists.
-   Also ask for a format reference for any page type with no comparable page, or "none" to use the closest other type. Wait for the reply. Then fetch only the pages the user gave you, check their parent (`shared/notion-rules.md`, "Access"), and add them to the inventory. If a link fails the parent check, say so and ask again.
+   Also ask for a format reference for any page type with no comparable page, or "none" to use the closest other type. Never ask this for Items. Wait for the reply. Then fetch only the pages the user gave you, check their parent (`shared/notion-rules.md`, "Access"), and add them to the inventory. If a link fails the parent check, say so and ask again.
    If the "Not found" list is empty, skip this step.
 4. **Read** all inventory pages in one pass. Reading needs no approval.
 5. **Compare.** Look for:

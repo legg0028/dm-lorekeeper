@@ -14,7 +14,7 @@ Follow `shared/notion-rules.md` (including "Review before writing"), `shared/cam
 2. **List new entities.** A new NPC, Place, Organisation, House, or Item gets a page only if it is likely to matter again. Skip incidental names. Start from "References from the user" in `03-conflicts.md`: a page the user pointed to is the target, "covered by <page>" means update that page instead of creating one, and "none" means it is a candidate for a new page. Search the main Campaign Database only for names not covered there. Use any format reference the user gave.
 3. **Draft updates to existing pages.** Targeted changes that fit the page's existing sections. Entity pages are player-visible: write only what the party knows.
 4. **Draft conflict corrections** from stage 3 that correct an entity page.
-5. **Draft new pages.** Copy the format of a comparable page. Set the `Category` property. Use only facts from the approved summary or established campaign pages; leave unknown fields blank rather than inventing them. Include links to the new page from the other entity pages you are changing.
+5. **Draft new pages.** Copy the format of a comparable page. For Items, use `templates/item-page.md`. Set the `Category` property. Use only facts from the approved summary or established campaign pages; leave unknown fields blank rather than inventing them. Include links to the new page from the other entity pages you are changing.
 6. **Draft index rows** for `shared/linked-pages.md`, following its "Index update rules".
 7. **Draft summary page links:** links to add on `Session NN - summary` for pages created or added to the index in this stage.
 

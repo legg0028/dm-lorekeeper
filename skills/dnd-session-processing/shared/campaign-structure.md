@@ -13,6 +13,7 @@ Facts about the STRIKE campaign's Notion layout that several stages need. Stage 
 
 - Entity pages are pages whose `Category` property is NPC, Place, Organisation, House, Item, or PC (the PC profiles).
 - New entity pages get their `Category` set to one of NPC, Place, Organisation, House, or Item.
+- **There are no Item pages yet.** Do not search for or ask about an Item format reference. Use `templates/item-page.md` for new Item pages until Item pages exist.
 - The "Player characters" table in `shared/linked-pages.md` lists every PC profile and player journal.
 
 ## Page visibility
