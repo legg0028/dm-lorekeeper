@@ -40,7 +40,7 @@ Stages 1 to 4 are conversation only. **No Notion writes before `SUMMARY FINAL`.*
 1. **Draft and review.** Read the target pages, draft every change for that stage, and show them to the user in `templates/change-review.md` format. Write nothing.
 2. **Apply.** Only after the user replies `APPLY` (see "Review before writing" in `shared/notion-rules.md`), make exactly the approved changes, verify them, and log them.
 
-Also stop and ask when a target, meaning, or knowledge label is unclear.
+Also stop and ask when a target, a meaning, or who knows something is unclear.
 
 ## Starting and resuming
 

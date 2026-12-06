@@ -13,7 +13,7 @@ Work through scenes in map order. For each scene:
 1. **Draft.** Reread that part of the transcript. Fill in `templates/scene-record.md`:
    - Setting: where, when, who.
    - Beats: what happened, in order, as short numbered points. One action or outcome per point. Say who did it.
-   - Discoveries: each with source and knowledge label (`shared/knowledge-categories.md`).
+   - Discoveries: one plain sentence each, saying who knows it and how sure it is (`shared/knowledge-categories.md`). No source or label tags.
    - Decisions, promises, and changes in relationships, resources, health, or status.
    - Open threads raised or closed.
    - DM-only facts, flagged for DM Secrets.

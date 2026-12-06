@@ -17,7 +17,7 @@ Item pages are player-visible. Write only what the party knows. Hidden propertie
 
 ## Known properties
 
-- [What it does, as far as the party knows. Label anything uncertain, for example "claimed by the merchant" or "the party suspects".]
+- [What it does, as far as the party knows. Say in plain words when something is uncertain, for example "the merchant claims" or "the party suspects".]
 
 ## Current holder
 

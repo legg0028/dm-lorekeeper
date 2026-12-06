@@ -12,7 +12,7 @@ Follow `shared/notion-rules.md` (including "Review before writing") and `shared/
 
 1. Reread DM Secrets (fresh read).
 2. For each item in the DM-only list, find where it belongs. Draft an addition, or an amendment to the existing entry.
-3. For each secret the party discovered or partly discovered this session, draft an update showing what is now known and by whom (`Party` or a PC name). Keep the remaining hidden truth labelled `DM`.
+3. For each secret the party discovered or partly discovered this session, draft an update that says in plain words what the party, or one PC, now knows. Say clearly what is still known only to the DM.
 4. Keep existing distinctions and uncertainty. Do not turn a theory, claim, or rumour into fact.
 5. Include inline links to related entity pages.
 

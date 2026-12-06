@@ -34,7 +34,7 @@ These rules apply to every stage that reads or writes Notion. Stage files add ru
 - Do not add duplicate lore. If the information exists, amend it in place.
 - Do not add "Related pages" sections. Link pages inline in the prose, following "Linking rules" in `shared/linked-pages.md`.
 - Plan all prose and links for one page together. Send the independent replacements for that page in one update call when supported.
-- If a target, meaning, or knowledge label is unclear, ask before changing that item. Block only that item and continue with independent ones.
+- If a target, a meaning, or who knows something is unclear, ask before changing that item. Block only that item and continue with independent ones.
 - Respect any narrower instruction, such as limiting work to named pages or asking for a proposal only.
 
 ## Review before writing

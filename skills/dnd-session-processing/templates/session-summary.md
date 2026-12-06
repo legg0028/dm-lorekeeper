@@ -15,7 +15,7 @@
 
 ## Key discoveries
 
-- [Item] - source: [who] - label: [who knows] + [how certain]
+- [One plain sentence: what was learned, who knows it, and how sure it is.]
 
 ## Character moments and decisions
 

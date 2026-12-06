@@ -11,7 +11,7 @@ Show this before any Notion write in stages 5 to 10. Number items `N.1`, `N.2`, 
 | [Current text, or "No existing content"] | [Exact replacement or addition, with links shown] |
 
 - **Why:** [What in the approved summary, scene record, or conflict resolution requires this]
-- **Knowledge label:** [who knows: DM / Party / PC name] + [how certain: fact / claim / rumour / theory / unresolved], or not applicable
+- **Who knows, how sure:** [One plain sentence, for example "Only the DM knows. Confirmed."], or not applicable
 
 For an insertion, show the insertion point and a line of surrounding text. For an amendment, show the exact resulting text.
 
@@ -25,7 +25,7 @@ For an insertion, show the insertion point and a line of surrounding text. For a
 
 - **Why:** [Why the approved session requires this page]
 - **Duplicate search:** [Names and aliases searched, and the result]
-- **Knowledge label:** [label], or not applicable
+- **Who knows, how sure:** [One plain sentence], or not applicable
 
 ## N.3 Index: `shared/linked-pages.md`
 

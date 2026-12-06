@@ -10,7 +10,7 @@
 
 ## Discoveries
 
-- [What was learned] - source: [who/what] - label: [who knows] + [how certain]
+- [One plain sentence: what was learned, who knows it, and how sure it is. See `shared/knowledge-categories.md`.]
 
 ## Decisions and changes
 
