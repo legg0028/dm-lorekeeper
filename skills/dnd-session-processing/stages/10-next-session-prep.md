@@ -2,7 +2,7 @@
 
 **Goal:** Make `Session NN+1` by copying `Session NN`, removing the scenes this session resolved, and adding the new scenes that now need to happen.
 
-**Needs:** `04-summary.md` approved, and the locked scenes. `Session NN` (the preparation page for the session just played).
+**Needs:** `04-summary.md` approved, and the locked scenes. `Session NN` (the preparation page for the session just played). PC journals and profiles, to find links between leads.
 **Produces:** `Session NN+1`, verified. Entries in `change-log.md`.
 **Done when:** The user has replied `APPLY` or `SKIP`, and every approved change is applied and verified.
 
@@ -22,13 +22,19 @@ Do not rewrite the page, change its layout, or reword scenes that are still open
 2. **Sort each prep scene** against the approved summary and locked scenes:
    - **Resolved:** it played out, or events made it impossible. Remove it.
    - **Open:** not reached, or still relevant. Keep it exactly as it is.
-   - **Partly played:** ask the user whether to keep it as is, remove it, or trim it. If they want it trimmed, draft the exact new text.
-   Show the list as a table: prep scene, your call, and the session scene that resolved it (or "not reached"). Ask about any you are not sure of. Wait for the user to confirm the list.
-3. **Propose new scenes.** From the open threads in the approved summary, list scenes that now need to happen, one line each. Ask the user, in one numbered list:
-   - Which to add, and any to add that you missed.
-   - Where each one goes on the page (default: after the last open scene).
-   Wait for the answer. Then draft each new scene in the same format as the existing scenes on the page (headings, fields, bullet style). Use `templates/session-preparation.md` only for the parts of a scene the page has no example of. Offer options, not a fixed sequence. Do not decide player choices.
-4. **Plan the copy:**
+   - **Partly played:** ask whether to keep it as is, remove it, or trim it.
+3. **Find new scenes and group them.**
+   - List the open threads in the approved summary that no kept scene already covers.
+   - Read the PC journal and profile of each character a thread touches. Look for links between leads: the same NPC, item, memory, place, or personal goal.
+   - **Combine leads that serve the same character goal or thread into one scene.** For example, a book, a memory about that book, and an NPC who could trace the blood on it are one scene, not three. Give the scene a heading that names the shared goal.
+   - For each proposed scene, say in one line which leads it combines and why they belong together.
+4. **Ask once.** Show one message with:
+   - The table of existing prep scenes: heading, your call (resolved / open / partly played), and the session scene that resolved it, or "not reached".
+   - The proposed new scenes, one line each, with what they combine.
+   - One numbered list of questions covering everything: anything you are unsure of in the table, how to handle partly played scenes, which new scenes to add, any you missed, anything to combine or split, and where each one goes (default: after the last open scene).
+   Do not ask about carried-forward scenes and new scenes in separate rounds. Do not ask again about anything the user has already answered. Ask a follow-up only if an answer is unclear or adds something new.
+5. **Draft** after the user answers. Write trims as exact new text. Write each new scene in the same format as the existing scenes on the page (headings, fields, bullet style). Use `templates/session-preparation.md` only for the parts of a scene the page has no example of. Offer options, not a fixed sequence. Do not decide player choices.
+6. **Plan the copy:**
    - Location: under the same Arc as `Session NN`. If the session ended an arc, ask which Arc.
    - Title: `Session NN+1`, in the same format as existing session pages.
    - Copied child pages: plan to move each one in the copy to the trash (for example the copied `Session NN - summary`). Never touch the originals under `Session NN`.
@@ -36,7 +42,7 @@ Do not rewrite the page, change its layout, or reword scenes that are still open
 
 ## Review
 
-5. Show the items in `templates/change-review.md` format, in this order:
+7. Show the items in `templates/change-review.md` format, in this order:
    - `10.1` Duplicate `Session NN` as `Session NN+1`, with the location.
    - `10.2` Move the copied child pages in `Session NN+1` to the trash, listed by title.
    - `10.3` onward: one item per resolved scene to remove, showing the scene's heading and first line.
@@ -45,10 +51,10 @@ Do not rewrite the page, change its layout, or reword scenes that are still open
 
 ## Apply
 
-6. Duplicate `Session NN` with `notion-duplicate-page`. If it runs as an async task, wait for it to finish. Fetch the new page and check its parent is the planned Arc. Rename it to `Session NN+1`.
-7. Move the copied child pages in the new page to the trash. Check by parent that each one is the copy, not the original.
-8. Remove the resolved scenes, apply trims, and insert the new scenes, with `notion-update-page` (`update_content` or `insert_content`) and `preserve_internal_links: true`. Edit only the new page.
-9. Verify: reread `Session NN+1`. Check that only the approved scenes were removed, the new scenes are in place, open scenes are unchanged, and links are hyperlinks. Reread `Session NN` and check it is unchanged. Log each change.
+8. Duplicate `Session NN` with `notion-duplicate-page`. If it runs as an async task, wait for it to finish. Fetch the new page and check its parent is the planned Arc. Rename it to `Session NN+1`.
+9. Move the copied child pages in the new page to the trash. Check by parent that each one is the copy, not the original.
+10. Remove the resolved scenes, apply trims, and insert the new scenes, with `notion-update-page` (`update_content` or `insert_content`) and `preserve_internal_links: true`. Edit only the new page.
+11. Verify: reread `Session NN+1`. Check that only the approved scenes were removed, the new scenes are in place, open scenes are unchanged, and links are hyperlinks. Reread `Session NN` and check it is unchanged. Log each change.
 
 ## Do not
 
