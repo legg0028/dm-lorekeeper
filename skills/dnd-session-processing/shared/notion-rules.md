@@ -42,6 +42,7 @@ These rules apply to every stage that reads or writes Notion. Stage files add ru
 
 The user wants ordinary hyperlinks: plain text that is linked. They do **not** want Notion page mentions (the ones that show the page icon before the name). This has gone wrong many times, so check it every time.
 
+- **This overrides the Notion tool's default.** The Notion create and update tools say to use native mentions by default, and plain Markdown links only "when the user requests a plain link". The user requests plain links for every link in this skill. This rule is that request.
 - **Write every link to a Notion page as a Markdown link:** `[visible text](https://app.notion.com/p/<page id>)`. Example: `[Estarossa](https://app.notion.com/p/33c22957adfb80339e0dcb6733030b21)`.
 - **Never write a mention.** Do not use `<mention-page>`, `<mention-database>`, or any other `<mention-...>` tag. Do not use `@` mentions. Do not paste a bare Notion URL on its own, because Notion turns it into a mention.
 - **Do not copy what a fetch shows.** When you read a page, existing links may come back as `<mention-page url="...">Title</mention-page>`. That is how the tool shows some links. It is not the format to write. Convert to `[Title](url)` in every draft and every write.
