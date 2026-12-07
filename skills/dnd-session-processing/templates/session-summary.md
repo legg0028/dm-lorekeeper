@@ -3,6 +3,10 @@
 **Session:** NN | **Arc:** XX | **Date:** [date or unknown] | **Status:** Draft / SUMMARY FINAL
 **Present:** [PCs] | **Absent:** [PCs] | **Had a private moment:** [PC names only]
 
+## Overview
+
+[No more than 5 sentences. The big picture of the session: where the party went, what mattered most, and where things stand at the end. No scene-by-scene detail.]
+
 ## Scenes
 
 ### 1. [Scene heading] - [Where]
