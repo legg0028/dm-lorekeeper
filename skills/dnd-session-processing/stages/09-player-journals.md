@@ -21,13 +21,16 @@ Review and apply **one journal at a time**. Finish one before drafting the next.
 3. **Pick only what bears on those goals.** From the scenes this character was in, plus anything they were told about later, keep an item only if it advances, blocks, reveals, or changes one of their goals, or it is their own private moment. Leave out party business that does not touch a goal, even if the character was there.
    - Use only what this character witnessed or learned: party knowledge and their own private moments. Never other characters' private moments or DM-only facts.
    - List items you considered and left out under "Left out", in one line each, so the user can add one back.
-4. **Integrate, do not append.** Put each item into the section for the goal it touches, and amend related entries in place. Do not add a standalone "Session NN" section or recap at the end when the journal uses topical headings. Add a session heading only if that journal already uses a chronological session log, or the user asks.
+4. **Weave it in under the topic headings.** Journals are organised by topic, never by session.
+   - Put each item under the existing topic heading it belongs to, and blend it into the prose already there: extend a paragraph, amend an entry in place, or add a sentence or bullet where it fits. It should read as if it was always part of that topic.
+   - Make a new heading only for a topic that is completely new to this character. Name it after the topic (for example "The Stellar Seed" or "Ilyra Venn"), never after a session. Place it beside related topics.
+   - **Never add a "Session NN" heading, a dated entry, or a recap section,** even if the journal already has session headings from earlier runs. If it does, say so in one line in the draft and offer to fold them into topics as a separate change. Do not do that unless the user asks.
 5. Write third-person prose. Avoid duplicates. Existing entries are for context and duplicate checks only; do not copy them elsewhere.
 6. Plan links with the **safe link pass** in `shared/linked-pages.md`, and show them in the draft.
 
 **Review**
 
-7. Show this journal's items in `templates/change-review.md` format, each with the section it goes in. Wait for `APPLY`.
+7. Show this journal's items in `templates/change-review.md` format. For each item, name the topic heading it goes under and show the existing text around it, so the user can see it is woven in. Mark any new heading as **New topic** and say why no existing heading fits. Wait for `APPLY`.
 
 **Apply**
 
@@ -39,4 +42,5 @@ If nothing this session touched the character's goals (or they were absent and l
 
 - Do not copy one character's private moment to another journal.
 - Do not add general party events, party goals, or a session recap to a journal.
+- Do not add a session heading or organise anything by session.
 - Do not put lasting profile facts here instead of the PC profile (stage 6).
