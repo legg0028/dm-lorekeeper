@@ -57,6 +57,7 @@ Session pages follow `STRIKE - Campaign One > Arc XX > Session NN > Session NN -
 |---|---|
 | [🧭 DM Hub – Under The Inn](https://app.notion.com/p/41622957adfb81c9a7d3cd316c7fdbc7) | Campaign overview |
 | [DM Secrets & Behind the Screen](https://app.notion.com/p/41922957adfb81189f7ceb31f8772e74) | DM-only campaign records |
+| [Campaign Ideas](https://app.notion.com/p/43522957adfb813b9f8dc02c0e5b6527) | DM-only planned direction and undecided ideas (not canon) |
 | [STRIKE - Campaign One](https://app.notion.com/p/2f322957adfb8043944becd5ce15a3a1) | Campaign home |
 | [Arc 01](https://app.notion.com/p/33b22957adfb801a9017f4be7c5c07a9) | Arc page |
 | [Arc 02](https://app.notion.com/p/33f22957adfb80afb43eec3501f50b24) | Arc page |

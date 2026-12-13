@@ -1,0 +1,37 @@
+# Gaps mode
+
+Find what the campaign has not decided yet, and question the DM until it is.
+
+## 1. Find gaps
+
+Scan the core pages for every gap of these kinds:
+
+1. **Unexplained secrets:** a DM truth with no cause, origin or mechanism behind it.
+2. **Unplanned payoffs:** foreshadowing, hooks and leads with nothing planned for where they go.
+3. **Motiveless actors:** NPCs or factions with no stated goal or motive.
+4. **Unused PC hooks:** backstory, personal goals and player questions from the journals and DM Secrets that no thread serves yet.
+5. **Unanswered mysteries:** open questions the DM has not answered privately (open questions on the DM Hub with no answer in DM Secrets or Campaign Ideas).
+6. **Contradictions:** two pages that disagree.
+
+A gap already answered in Campaign Ideas is not a gap; note it as planned.
+
+Also list *Idea* and *Planned* entries in Campaign Ideas that look played out in a session summary. Read the summaries those entries point to.
+
+Done when every core page has been scanned for all six kinds.
+
+## 2. Show the list
+
+Show the gaps grouped by kind, one line each, with links, most important first. "Most important" means closest to the party's current situation or blocking an active thread. Also show the played-out entries and offer a *Used* change block for each.
+
+## 3. Question
+
+Ask about the gaps in rounds of 3 to 6 numbered questions, most important first. Each question:
+
+- Names the gap and links its source.
+- Offers your best answer, built on canon (see "Continuity" in `SKILL.md`), plus one alternative when the choice is open.
+
+The user can answer, say "skip", or switch to develop mode on one gap. Keep going round by round until the user stops or the list is empty.
+
+## 4. Hand back
+
+After each round, give paste-in blocks for the answers the user settled: Campaign Ideas for plans, and the canon question for anything decided as true. Contradictions get a block for the page that should change, quoting the current text.
