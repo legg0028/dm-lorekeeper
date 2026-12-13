@@ -92,7 +92,7 @@ Campaign Ideas holds only undecided or unrevealed plans. When an idea looks deci
 Every change is proposed and written **one at a time**. Never show a batch of changes.
 
 1. **List the queue in one line**, for example "6 changes to DM Secrets, 1 to the DM Hub", so the user knows how many are coming. Order it by page, then top to bottom within the page.
-2. **Fresh-read the target page** before proposing the first change on it. Draft every change from that read: copy existing text character for character, and match the section's existing style. If an earlier change in the queue already covers an item (the user pasted it by hand), drop it and say so.
+2. **Fresh-read the target page** before proposing the first change on it. Draft every change from that read: copy existing text character for character, and match the section's existing style. If the page already holds a queued change (the user added it by hand), drop it from the queue and say so.
 3. **Propose one change** in `templates/change-block.md` format, numbered `n of N`. Then stop and wait.
 4. **The user replies:**
    - `APPLY`: write exactly that change.
