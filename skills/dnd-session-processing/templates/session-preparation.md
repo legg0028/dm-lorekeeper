@@ -4,7 +4,7 @@ Stage 10 makes `Session NN+1` by duplicating `Session NN`, so the page's format 
 
 **Facts only.** Every line states a fact: what happened, what someone said or wants, where something is, what is known or unknown. No advice to the DM, no "if the party...", no "let them choose", no "don't assume". See "Facts only" in `stages/10-next-session-prep.md`.
 
-Every topic goes under **Party Goals** or under one character in **Individual Player Goals** (see "Page layout" in `stages/10-next-session-prep.md`). The parts below are what a topic can contain.
+Every topic is a subheading under **Party Goals** or **Individual Player Goals** (for an individual topic, name the character in the heading) (see "Page layout" in `stages/10-next-session-prep.md`). The parts below are what a topic can contain.
 
 ## Where things stand
 
