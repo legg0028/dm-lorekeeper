@@ -25,12 +25,9 @@ Show the gaps grouped by kind, one line each, with links, most important first. 
 
 ## 3. Question
 
-Ask about the gaps in rounds of 3 to 6 numbered questions, most important first. Each question:
+Ask about the gaps in rounds, most important first, in "Question format" (`SKILL.md`). Each question names one gap, links its source, and offers your best answer built on canon (see "Continuity" in `SKILL.md`).
 
-- Names the gap and links its source.
-- Offers your best answer, built on canon (see "Continuity" in `SKILL.md`), plus one alternative when the choice is open.
-
-The user can answer, say "skip", or switch to develop mode on one gap. Keep going round by round until the user stops or the list is empty.
+The user can answer, say "skip", or switch to develop mode on one gap. A gap that becomes a develop thread follows `modes/develop.md` from its step 1: it starts a new design tree, asked in rounds. Keep going until the user stops or the list is empty.
 
 ## 4. Hand back
 

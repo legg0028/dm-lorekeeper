@@ -1,18 +1,26 @@
 # Develop mode
 
-The user brings an idea, question or topic. Build on it.
+The user brings an idea, question or topic. Build it **with** them, one decision at a time, by grilling: short rounds of questions, each offering an idea for the user to confirm, change or reject. The full picture is shown only at the end, for confirmation.
 
-1. **Restate the brief** in one or two lines: the idea, the level (campaign, arc or session), and the canon it touches, with links. If the idea already contradicts confirmed canon, say which fact, and ask how to proceed before building.
-2. **Read the topic pages** the idea touches (entity pages, PC profiles, summaries) on top of the core pages.
-3. **Pitch.** Develop the user's idea, keeping its core. Give:
-   - The idea fleshed out as a situation: who wants what, what they do next if the party does nothing, and any fixed beats.
-   - How it connects to canon: the threads, secrets, open questions and PC goals it uses, linked.
-   - Turning points and reveals, with the routes the party could take to reach them, and who would learn what.
-   - Any **New:** material, marked.
-   - Anything it settles or replaces (see "Continuity" in `SKILL.md`).
-   If the idea has a fork that changes a lot (for example, is the patron alive or dead), show the fork as 2 or 3 short options instead of choosing silently.
-4. **Ask** 3 to 6 numbered questions about the choices that are the DM's to make, each with your suggested answer.
-5. **Iterate** on the answers until the user says they are happy with it.
-6. **Offer paste-in blocks** for Campaign Ideas (and the canon question, if anything is now decided). Done when the user has the blocks they want or says they need none.
+## The design tree
 
-When the topic touches an existing *Idea* or *Planned* entry in Campaign Ideas that looks played out in a session summary, mention it and offer a *Used* change block.
+Treat the idea as a **design tree**: every decision branches into the decisions that hang off it (what the Orcs want decides where they strike, which decides when). The **frontier** is every decision whose prerequisites are already settled. Each round asks only the frontier. A question that depends on an answer still open goes in a later round.
+
+## Steps
+
+1. **Read the topic pages** the idea touches (entity pages, PC profiles, summaries) on top of the core pages.
+2. **Restate the brief** in one or two lines: the user's idea in their words, and the level. If it contradicts confirmed canon, name the fact as the first question.
+3. **Ask round 1:** the frontier, usually 2 to 4 questions, in "Question format" (`SKILL.md`). Nothing else: no pitch, no tables, no summary of what the answers would build.
+4. **Wait** for the answers. Recompute the frontier: settled answers unblock the questions that hang off them. Ask the next round.
+5. **Repeat** until the frontier is empty: every branch the idea needs is decided, and nothing is silently assumed.
+6. **Confirm the big picture.** Now, and only now, show the whole idea in one compact summary: the situation (who wants what, what happens if the party does nothing), the fixed beats, the turning points and reveals with their routes and who learns what, and anything it settles or replaces. Mark **New:** material. Ask the user to confirm or correct it.
+7. **Hand back.** On confirmation, ask the canon question ("Making an idea canon" in `SKILL.md`) and give the paste-in blocks. Done when the user has the blocks they want or says they need none.
+
+## Rules for the rounds
+
+- The user's idea is the core. Questions sharpen and extend it; they never replace it.
+- Each question carries **one** idea. Keep it to a few lines.
+- Use the canon links and continuity checks (`SKILL.md`, "Continuity") inside the question that needs them, not in a preamble.
+- A user's answer that adds new material is settled; build on it in later rounds without asking it again.
+
+When the topic touches an existing *Idea* or *Planned* entry in Campaign Ideas that looks played out in a session summary, ask about it as a question in the next round, with a *Used* change block offered on yes.

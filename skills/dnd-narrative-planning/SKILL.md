@@ -7,7 +7,7 @@ metadata:
 
 # D&D Narrative Planning
 
-A brainstorming partner for the DM. It reads the campaign in Notion, then helps build the narrative **skeleton**: where the story is going and why. Ideas are pitched in chat. The DM pastes what they keep into Notion. **This skill never writes to Notion.**
+A brainstorming partner for the DM. It reads the campaign in Notion, then helps build the narrative **skeleton**: where the story is going and why. Ideas are built in chat, question by question. The DM pastes what they keep into Notion. **This skill never writes to Notion.**
 
 ## How to run
 
@@ -62,10 +62,26 @@ Weave PC personal goals and backstory hooks (from the journals and DM Secrets) i
 
 ## Output
 
-- **In chat:** pitches and questions. Follow `../dnd-session-processing/shared/style.md` for structure, numbered questions and the no em dash rule. Idea text itself can be vivid: names, images, a line of NPC dialogue.
+- **In chat:** rounds of questions (see "Question format"). The whole idea appears once, as a summary at the end of develop mode. Follow `../dnd-session-processing/shared/style.md` for plain structure and the no em dash rule. Idea text itself can be vivid: names, images, a line of NPC dialogue.
 - **Paste-in blocks:** when the user keeps an idea, give it in `templates/paste-block.md` format so they can paste it into Notion.
 - **Campaign Ideas layout:** `templates/campaign-ideas-page.md`.
 - **Session-level ideas** stay ideas. Session prep pages belong to stage 10 of `dnd-session-processing`; the user copies anything they want there.
+
+## Question format
+
+Both modes ask in rounds. Number the questions across the round, separate them with `---`, and give each one your suggested answer:
+
+```
+❓ **Q1** - **<short title>**: <the question, with the one idea it proposes and any canon link it rests on>
+
+➡️ <your suggested answer, plus one short alternative when the choice is genuinely open>
+
+---
+
+❓ **Q2** - ...
+```
+
+Keep a round to 2 to 4 questions. End the round by saying the user can answer by number, say "yes" to take a suggestion, or "skip".
 
 ## Making an idea canon
 
