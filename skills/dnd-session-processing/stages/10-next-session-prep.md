@@ -16,6 +16,21 @@ The method has three steps, always in this order:
 
 Do not rewrite the page, change its layout, or reword scenes that are still open. **Never edit `Session NN` itself.**
 
+## Page layout: two sections
+
+Prep pages have two top-level sections. Every topic goes in one of them:
+
+- **Party Goals:** threads the whole party is pursuing or facing together (for example a job offer, a faction watching them, a shared threat).
+- **Individual Player Goals:** threads tied to one character's own goals (backstory, personal quest, private lead). Group these by character, using the character subheadings already on the page. If a character has no subheading yet, add one with their name.
+
+Rules:
+
+- A topic that serves one character's goal goes under that character, even if the party was there when it came up.
+- A topic that touches several characters but serves no single one goes under Party Goals.
+- Never put the same topic in both sections. If it could fit either, pick the one where its main goal sits and say why in the draft; ask if unsure.
+- If a kept topic on the copied page sits in the wrong section, propose moving it in the review.
+- If the copied page does not have these two sections yet, propose adding them and sorting every kept topic into them.
+
 ## Draft (no writes)
 
 1. **Read `Session NN`** (fresh read). List its prep scenes in order, using the page's own headings. Note any child pages (for example `Session NN - summary`), because a duplicate copies them.
@@ -28,10 +43,11 @@ Do not rewrite the page, change its layout, or reword scenes that are still open
    - Read the PC journal and profile of each character a thread touches. Look for links between leads: the same NPC, item, memory, place, or personal goal.
    - **Combine leads that serve the same character goal or thread into one scene.** For example, a book, a memory about that book, and an NPC who could trace the blood on it are one scene, not three. Give the scene a heading that names the shared goal.
    - For each proposed scene, say in one line which leads it combines and why they belong together.
+   - Assign each scene to Party Goals or to one character under Individual Player Goals (see "Page layout").
 4. **Ask once.** Show one message with:
-   - The table of existing prep scenes: heading, your call (resolved / open / partly played), and the session scene that resolved it, or "not reached".
-   - The proposed new scenes, one line each, with what they combine.
-   - One numbered list of questions covering everything: anything you are unsure of in the table, how to handle partly played scenes, which new scenes to add, any you missed, anything to combine or split, and where each one goes (default: after the last open scene).
+   - The table of existing prep scenes: heading, section (Party Goals, or the character), your call (resolved / open / partly played), and the session scene that resolved it, or "not reached".
+   - The proposed new scenes, one line each, with what they combine and the section they go in.
+   - One numbered list of questions covering everything: anything you are unsure of in the table, how to handle partly played scenes, which new scenes to add, any you missed, anything to combine or split, and where each one goes (default: at the end of its section).
    Do not ask about carried-forward scenes and new scenes in separate rounds. Do not ask again about anything the user has already answered. Ask a follow-up only if an answer is unclear or adds something new.
 5. **Draft** after the user answers. Write trims as exact new text. Write each new scene in the same format as the existing scenes on the page (headings, fields, bullet style). Use `templates/session-preparation.md` only for the parts of a scene the page has no example of. Write facts only (see below).
 6. **Plan the copy:**
