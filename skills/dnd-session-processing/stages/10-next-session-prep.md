@@ -63,6 +63,7 @@ Prep pages hold facts, not advice. This applies to new scenes, trims, and anythi
 - **Write:** what happened, who said or wants what, where things and people are, what the party knows, what is unknown, and DM-only truths.
 - **Do not write** instructions or reminders to the DM, such as "If they return or investigate, let them choose their approach", "Don't assume they can enter", "Keep his claims attributed to him", "Don't decide the result in advance", or "ask what they hope to learn".
 - **State uncertainty as a fact,** not as advice: "Nobody is known to be pursuing them" or "Whether Ilyra can trace the blood is unknown".
+- **No prep checklist.** Do not add a checklist, to-do list, or task list (for example "Preparation checklist" or `- [ ]` items). If the copied page already has one, propose removing it in the review.
 - Before showing the review, reread every new line. Delete or rewrite any line that tells the DM what to do.
 
 ## Do not
@@ -70,3 +71,4 @@ Prep pages hold facts, not advice. This applies to new scenes, trims, and anythi
 - Never edit `Session NN`.
 - Never create `Session NN+1 - summary`.
 - Do not remove a scene the user has not confirmed as resolved.
+- Do not add a prep checklist or to-do list.
