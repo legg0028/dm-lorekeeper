@@ -33,7 +33,7 @@ Do not rewrite the page, change its layout, or reword scenes that are still open
    - The proposed new scenes, one line each, with what they combine.
    - One numbered list of questions covering everything: anything you are unsure of in the table, how to handle partly played scenes, which new scenes to add, any you missed, anything to combine or split, and where each one goes (default: after the last open scene).
    Do not ask about carried-forward scenes and new scenes in separate rounds. Do not ask again about anything the user has already answered. Ask a follow-up only if an answer is unclear or adds something new.
-5. **Draft** after the user answers. Write trims as exact new text. Write each new scene in the same format as the existing scenes on the page (headings, fields, bullet style). Use `templates/session-preparation.md` only for the parts of a scene the page has no example of. Offer options, not a fixed sequence. Do not decide player choices.
+5. **Draft** after the user answers. Write trims as exact new text. Write each new scene in the same format as the existing scenes on the page (headings, fields, bullet style). Use `templates/session-preparation.md` only for the parts of a scene the page has no example of. Write facts only (see below).
 6. **Plan the copy:**
    - Location: under the same Arc as `Session NN`. If the session ended an arc, ask which Arc.
    - Title: `Session NN+1`, in the same format as existing session pages.
@@ -55,6 +55,15 @@ Do not rewrite the page, change its layout, or reword scenes that are still open
 9. Move the copied child pages in the new page to the trash. Check by parent that each one is the copy, not the original.
 10. Remove the resolved scenes, apply trims, and insert the new scenes, with `notion-update-page` (`update_content` or `insert_content`) and `preserve_internal_links: true`. Edit only the new page.
 11. Verify: reread `Session NN+1`. Check that only the approved scenes were removed, the new scenes are in place, open scenes are unchanged, and links are hyperlinks. Reread `Session NN` and check it is unchanged. Log each change.
+
+## Facts only
+
+Prep pages hold facts, not advice. This applies to new scenes, trims, and anything else this stage writes.
+
+- **Write:** what happened, who said or wants what, where things and people are, what the party knows, what is unknown, and DM-only truths.
+- **Do not write** instructions or reminders to the DM, such as "If they return or investigate, let them choose their approach", "Don't assume they can enter", "Keep his claims attributed to him", "Don't decide the result in advance", or "ask what they hope to learn".
+- **State uncertainty as a fact,** not as advice: "Nobody is known to be pursuing them" or "Whether Ilyra can trace the blood is unknown".
+- Before showing the review, reread every new line. Delete or rewrite any line that tells the DM what to do.
 
 ## Do not
 

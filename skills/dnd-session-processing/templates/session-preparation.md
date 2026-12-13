@@ -2,36 +2,25 @@
 
 Stage 10 makes `Session NN+1` by duplicating `Session NN`, so the page's format comes from `Session NN`. Write new scenes in the same format as the existing scenes on that page. Use the parts below only where the page has no example to follow. Do not add these as whole new sections to the page.
 
-**Status:** Draft prepared from the approved summary and current campaign pages.
+**Facts only.** Every line states a fact: what happened, what someone said or wants, where something is, what is known or unknown. No advice to the DM, no "if the party...", no "let them choose", no "don't assume". See "Facts only" in `stages/10-next-session-prep.md`.
 
-## Session aim
+## Where things stand
 
-[What the session can explore or put in motion, without requiring a predetermined outcome.]
+- [Where the party is and what they last did.]
 
-## Likely opening
+## People
 
-[A plausible opening situation, with room for player choices.]
+- [NPC: current situation, what they want, what they have said or promised.]
 
-## Relevant NPCs and interactions
+## Places
 
-- [NPC, current motivation/state, and possible interaction]
+- [Place: what is there and what has happened there.]
 
-## Potential encounters and locations
+## Leads
 
-- [Optional encounter or location, purpose, and relevant context]
+- [What the party knows about the lead, and from whom.]
+- [What is still unknown, stated as a fact: "Whose blood is on the book is unknown."]
 
-## Flexible leads and opportunities
+## DM-only
 
-- [Lead/opportunity and where it could go; avoid assuming the party takes it]
-
-## DM-only information
-
-- [Secrets or contingencies relevant to preparation; clearly distinguish facts from possibilities]
-
-## Outstanding questions
-
-- [Unresolved question to monitor or prepare around]
-
-## Preparation checklist
-
-- [ ] [Concrete preparation task]
+- [Hidden truth, as fact. Label anything not yet decided as undecided.]
