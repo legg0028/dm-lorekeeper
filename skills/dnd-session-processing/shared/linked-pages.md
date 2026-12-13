@@ -71,6 +71,8 @@ Session pages follow `STRIKE - Campaign One > Arc XX > Session NN > Session NN -
 | [Session 09 - summary](https://app.notion.com/p/42522957adfb81958603ea62d49a13a7) | Session summary |
 | [Session 10](https://app.notion.com/p/42522957adfb811ea0ebc04c85d0fe75) | Session page (preparation) |
 | [Session 10 - summary](https://app.notion.com/p/42e22957adfb81f387dbd6db39da024e) | Session summary |
+| [Session 11](https://app.notion.com/p/42e22957adfb816ca707f93ef3f09a93) | Session page (preparation) |
+| [Session 11 - summary](https://app.notion.com/p/43422957adfb816a88d4f8c68a230ab2) | Session summary |
 ## Main Campaign Database pages
 
 The following entries were read from the main Campaign Database. Link a page when it is clearly referenced and the "Linking rules" allow.
@@ -87,6 +89,7 @@ The following entries were read from the main Campaign Database. Link a page whe
 | [Ashryn 'The Bold’](https://app.notion.com/p/e6870ac5a87048e093e38af6926e57d9) | NPC |
 | [Bell tower](https://app.notion.com/p/7074968edcc7411782785be32eff24e5) | Place |
 | [Book monster?](https://app.notion.com/p/0511d80b8d194f7f8d368573f9f579c8) | Uncategorised |
+| [Bottomless tub bathhouse](https://app.notion.com/p/42e22957adfb81cbad31ca43e740f618) | Place |
 | [Bren Tallow](https://app.notion.com/p/41422957adfb81bfb6b5ea9212ccad3b) | NPC |
 | [Brenda Gorstag](https://app.notion.com/p/1e822957adfb802cb231f158f15e89d2) | NPC |
 | [Bridge District](https://app.notion.com/p/ac6b39f36ea64a83b5068d6443ac5dcc) | Place |
@@ -112,6 +115,7 @@ The following entries were read from the main Campaign Database. Link a page whe
 | [Deep Thread Mine](https://app.notion.com/p/38122957adfb8031b715f40c79ca2144) | Place |
 | [Deep Wood](https://app.notion.com/p/664748fa62674f35902752c8a88dda0d) | Place |
 | [DM Nathan’s House Rules](https://app.notion.com/p/18622957adfb8061b44fd9c8d7a8afb3) | Uncategorised |
+| [Dodger](https://app.notion.com/p/43422957adfb81919027f071324502dc) | NPC |
 | [Dr. Selene Nahl](https://app.notion.com/p/478e623038bf4b979fcd6e0e29f02a40) | NPC |
 | [Durnik](https://app.notion.com/p/41a22957adfb81cc835ad78b90b44549) | NPC |
 | [Eiravel Grove](https://app.notion.com/p/35422957adfb8034a841d6f38f38cb2e) | Place |
@@ -227,6 +231,7 @@ The following entries were read from the main Campaign Database. Link a page whe
 | [Steam Wells](https://app.notion.com/p/41422957adfb81a2af30cff644643e36) | Place |
 | [Stonewell](https://app.notion.com/p/41d22957adfb81cfbc29c0253d05a1bd) | Place |
 | [Subterranean Engine Room](https://app.notion.com/p/1f622957adfb80f1bf74dd71cde074e1) | Place |
+| [Sundry’s Magical-ish Goods](https://app.notion.com/p/42e22957adfb8174a068c66a7b8a54fa) | Place |
 | [Sunfire Tribe](https://app.notion.com/p/7903edeb1baf4bfc80cb90ae41597d97) | Organisation |
 | [Thaelion Vireth](https://app.notion.com/p/41422957adfb814284dfedc88fbcdb3d) | NPC |
 | [The Arbiter of the Empty Throne](https://app.notion.com/p/a6a5c00a1fe54c2e96358421b43bbd53) | NPC |
