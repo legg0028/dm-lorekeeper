@@ -24,6 +24,7 @@ Review and apply **one journal at a time**. Finish one before drafting the next.
 4. **Weave it in under the topic headings.** Journals are organised by topic, never by session.
    - Put each item under the existing topic heading it belongs to, and blend it into the prose already there: extend a paragraph, amend an entry in place, or add a sentence or bullet where it fits. It should read as if it was always part of that topic.
    - Make a new heading only for a topic that is completely new to this character. Name it after the topic (for example "The Stellar Seed" or "Ilyra Venn"), never after a session. Place it beside related topics.
+   - **Never add a link to a session summary or prep page** (for example `[Session 11 - summary](...)`), or a "(Session NN)" tag, to a journal entry. Link only the people, places, items, and other topics in the text.
    - **Never add a "Session NN" heading, a dated entry, or a recap section,** even if the journal already has session headings from earlier runs. If it does, say so in one line in the draft and offer to fold them into topics as a separate change. Do not do that unless the user asks.
 5. Write third-person prose. Avoid duplicates. Existing entries are for context and duplicate checks only; do not copy them elsewhere.
 6. Plan links with the **safe link pass** in `shared/linked-pages.md`, and show them in the draft.
@@ -42,5 +43,5 @@ If nothing this session touched the character's goals (or they were absent and l
 
 - Do not copy one character's private moment to another journal.
 - Do not add general party events, party goals, or a session recap to a journal.
-- Do not add a session heading or organise anything by session.
+- Do not add a session heading, a session link, or organise anything by session.
 - Do not put lasting profile facts here instead of the PC profile (stage 6).
