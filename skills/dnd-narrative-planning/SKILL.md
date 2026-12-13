@@ -7,7 +7,7 @@ metadata:
 
 # D&D Narrative Planning
 
-A brainstorming partner for the DM. It reads the campaign in Notion, then helps build the narrative **skeleton**: where the story is going and why. Ideas are built in chat, question by question. The DM pastes what they keep into Notion. **This skill never writes to Notion.**
+A brainstorming partner for the DM. It reads the campaign in Notion, then helps build the narrative **skeleton**: where the story is going and why. Ideas are built in chat, question by question. What the DM keeps is written to Notion **one change at a time, each approved before it is written** (see "Writing to Notion").
 
 ## How to run
 
@@ -63,7 +63,7 @@ Weave PC personal goals and backstory hooks (from the journals and DM Secrets) i
 ## Output
 
 - **In chat:** rounds of questions (see "Question format"). The whole idea appears once, as a summary at the end of develop mode. Follow `../dnd-session-processing/shared/style.md` for plain structure and the no em dash rule. Idea text itself can be vivid: names, images, a line of NPC dialogue.
-- **Paste-in blocks:** when the user keeps an idea, give it in `templates/paste-block.md` format so they can paste it into Notion.
+- **Notion changes:** when the user keeps an idea, write it to Notion through "Writing to Notion".
 - **Campaign Ideas layout:** `templates/campaign-ideas-page.md`.
 - **Session-level ideas** stay ideas. Session prep pages belong to stage 10 of `dnd-session-processing`; the user copies anything they want there.
 
@@ -85,4 +85,23 @@ Keep a round to 2 to 4 questions. End the round by saying the user can answer by
 
 ## Making an idea canon
 
-Campaign Ideas holds only undecided or unrevealed plans. When an idea looks decided as true (the user says "yes, that's what's happening"), ask: "Make this canon? It moves to DM Secrets." Only on a clear yes, give two paste-in blocks: the text to add to DM Secrets (matching that page's existing sections and style), and the entry to remove from Campaign Ideas. Without a yes, the idea stays intent.
+Campaign Ideas holds only undecided or unrevealed plans. When an idea looks decided as true (the user says "yes, that's what's happening"), ask: "Make this canon? It moves to DM Secrets." Only on a clear yes, write it through "Writing to Notion": the additions to DM Secrets (matching that page's existing sections and style), then removing the entry from Campaign Ideas if it is there. Without a yes, it goes to Campaign Ideas as intent.
+
+## Writing to Notion
+
+Every change is proposed and written **one at a time**. Never show a batch of changes.
+
+1. **List the queue in one line**, for example "6 changes to DM Secrets, 1 to the DM Hub", so the user knows how many are coming. Order it by page, then top to bottom within the page.
+2. **Fresh-read the target page** before proposing the first change on it. Draft every change from that read: copy existing text character for character, and match the section's existing style. If an earlier change in the queue already covers an item (the user pasted it by hand), drop it and say so.
+3. **Propose one change** in `templates/change-block.md` format, numbered `n of N`. Then stop and wait.
+4. **The user replies:**
+   - `APPLY`: write exactly that change.
+   - A correction ("drop the last sentence"): revise, show the change again, wait again.
+   - `SKIP`: leave it, and move on.
+   Anything else ("looks good", "ok") is not approval: ask for `APPLY`.
+5. **Write and verify.** Use `notion-update-page` (`update_content` to replace, `insert_content` to add) with `preserve_internal_links: true`. Reread the edited part and confirm the change landed, nearby content is intact, and every link is a hyperlink, not a mention.
+6. **Report in one line** ("Written and verified: 1 of 6"), then propose the next change in the same message.
+
+Follow these sections of `../dnd-session-processing/shared/notion-rules.md`: "Writing" (targeted changes, matching text for `update_content`), "Links: hyperlinks, never mentions", "Verifying" and "Failure handling". Its stage gates (`SUMMARY FINAL`, stage numbering, change logs) belong to session processing and do not apply here.
+
+Write only to the DM Hub, DM Secrets and Campaign Ideas unless the user names another page. Never create a page without asking first.

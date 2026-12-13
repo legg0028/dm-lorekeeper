@@ -14,7 +14,7 @@ Treat the idea as a **design tree**: every decision branches into the decisions 
 4. **Wait** for the answers. Recompute the frontier: settled answers unblock the questions that hang off them. Ask the next round.
 5. **Repeat** until the frontier is empty: every branch the idea needs is decided, and nothing is silently assumed.
 6. **Confirm the big picture.** Now, and only now, show the whole idea in one compact summary: the situation (who wants what, what happens if the party does nothing), the fixed beats, the turning points and reveals with their routes and who learns what, and anything it settles or replaces. Mark **New:** material. Ask the user to confirm or correct it.
-7. **Hand back.** On confirmation, ask the canon question ("Making an idea canon" in `SKILL.md`) and give the paste-in blocks. Done when the user has the blocks they want or says they need none.
+7. **Hand back.** On confirmation, ask the canon question ("Making an idea canon" in `SKILL.md`), then work through the changes one at a time ("Writing to Notion" in `SKILL.md`). Done when every change is written and verified or skipped.
 
 ## Rules for the rounds
 
