@@ -34,6 +34,10 @@ These rules apply to every stage that reads or writes Notion. Stage files add ru
 - Do not add duplicate lore. If the information exists, amend it in place.
 - Do not add "Related pages" sections. Link pages inline in the prose, following "Linking rules" in `shared/linked-pages.md`.
 - Every link is a hyperlink, never a Notion mention. See "Links: hyperlinks, never mentions" below.
+- **Matching text for `update_content`.** `old_str` must match the page exactly, so:
+  - Copy `old_str` character for character from the **fresh fetch output**. Never rebuild it from the review table, the draft, or memory. Links, bold tags, apostrophes, and spacing must be exactly as fetched.
+  - Use the smallest unique piece of text, inside one bullet or paragraph. To add to the end of a long bullet, anchor on its last sentence only (for example `old_str`: "he can leave messages through a boy outside." and `new_str`: that sentence plus the approved addition). Do not include the leading `- ` or the whole bullet unless you need to.
+  - In the review, the "Existing" column shows the text as fetched, so it matches what `old_str` will be.
 - Plan all prose and links for one page together. Send the independent replacements for that page in one update call when supported.
 - If a target, a meaning, or who knows something is unclear, ask before changing that item. Block only that item and continue with independent ones.
 - Respect any narrower instruction, such as limiting work to named pages or asking for a proposal only.
@@ -81,7 +85,8 @@ Dependent items: if an item depends on an earlier stage's item the user rejected
 
 ## Failure handling
 
-- If an edit fails or verification shows a difference, stop editing that page, report the problem, and do not retry destructive operations blindly.
+- **"No matches found" from `update_content`** means nothing was changed. Fetch the page again, find the approved passage, copy a new `old_str` from the fetched text, and retry once. Do this without asking, as long as the resulting text is exactly what the user approved. If the passage has changed since the review, or the result would differ from what was approved, stop and show the item for review again.
+- If any other edit fails or verification shows a difference, stop editing that page, report the problem, and do not retry destructive operations blindly.
 - Skip items that depend on the failed target (such as a link to a page that failed to create). Continue with independent items and stages.
 - Before retrying a page creation, search for the page. A create that timed out may have succeeded.
 
