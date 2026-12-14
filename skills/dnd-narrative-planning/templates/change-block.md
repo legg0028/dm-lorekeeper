@@ -34,6 +34,21 @@ He may suspect preparations for war ... His trade slid by steps: ...
 Reply `APPLY`, a correction, or `SKIP`.
 ````
 
+## Creating a page
+
+Give the database, the properties, then the full page body.
+
+````
+**Change 1 of 9 - New page in Campaign Database: Old Marrow**
+Properties: Category `NPC`, Tags `NPC`, Parent Location [Miwahfra](url)
+
+```
+<full page body>
+```
+
+Reply `APPLY`, a correction, or `SKIP`.
+````
+
 ## Rules
 
 - Write links as `[text](url)` hyperlinks.

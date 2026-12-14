@@ -31,4 +31,4 @@ The user can answer, say "skip", or switch to develop mode on one gap. A gap tha
 
 ## 4. Hand back
 
-After each round, write the answers the user settled, one change at a time ("Writing to Notion" in `SKILL.md`): Campaign Ideas for plans, and the canon question for anything decided as true. A contradiction becomes a change to the page that should change. Contradictions on player-visible pages (journals, summaries, entity pages) belong to session processing: list them for the user instead of writing them.
+After each round, write the answers the user settled, one change at a time ("Writing to Notion" in `SKILL.md`): Campaign Ideas for plans, and the canon question for anything decided as true. A contradiction becomes a change to the page that should change. Contradictions on journals, session summaries or existing entity pages belong to session processing: list them for the user instead of writing them.

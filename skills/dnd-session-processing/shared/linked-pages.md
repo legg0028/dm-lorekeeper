@@ -24,7 +24,7 @@ Use this reference as the canonical page lookup list. This file is the only sour
 - Match the context to the listed page; a similar name alone is not enough.
 - Link named NPCs, PCs, Places, Organisations, Houses, Items, events, and campaign records when the page is clearly the intended reference.
 - Preserve the text and formatting around each link. Do not add facts or change knowledge boundaries while adding links.
-- On player-visible pages, link only player-visible pages (`shared/campaign-structure.md`, "Page visibility").
+- On player-read pages, follow the linking limit in `shared/campaign-structure.md`, "Page visibility".
 - If a page is missing from this list, search for it and check its parent as "Access" in `shared/notion-rules.md` describes before linking. When two pages could match, leave the text unlinked.
 - Do not create a page solely to have something to link. Leave the text unlinked if no canonical page exists.
 - Verify every link change using the safe link pass below.
@@ -195,8 +195,10 @@ The following entries were read from the main Campaign Database. Link a page whe
 | [Obsidian Arena](https://app.notion.com/p/41422957adfb81ceb471d051476d51a0) | Place |
 | [Obsidian Bay](https://app.notion.com/p/dfbd613529224ca197a1cfb4eeaadc69) | Place |
 | [Oghma Library](https://app.notion.com/p/972cbb92d1de4affaa5c9ea1fad7afca) | Place |
+| [Old Marrow](https://app.notion.com/p/43622957adfb8134a7bfdc2b19c52b54) | NPC |
 | [Old Winch Garruk](https://app.notion.com/p/8b08a8a4a2fa4a69b4931ee6a6e45f84) | NPC |
 | [Older = unstable magic](https://app.notion.com/p/16a22957adfb81ba873bee791d4a6484) | Uncategorised |
+| [Ossa Kehl](https://app.notion.com/p/43622957adfb8120a144e80c2c5eecd2) | NPC |
 | [Pink Island](https://app.notion.com/p/41422957adfb81f792ffdb7602c6fb09) | Place |
 | [Port Mast](https://app.notion.com/p/ee5140ab32d647bface68acb38ae2f16) | Place |
 | [Purr-had](https://app.notion.com/p/fdd04f642efa4d099ab1b17872ccb54b) | NPC |
@@ -234,6 +236,7 @@ The following entries were read from the main Campaign Database. Link a page whe
 | [Subterranean Engine Room](https://app.notion.com/p/1f622957adfb80f1bf74dd71cde074e1) | Place |
 | [Sundry’s Magical-ish Goods](https://app.notion.com/p/42e22957adfb8174a068c66a7b8a54fa) | Place |
 | [Sunfire Tribe](https://app.notion.com/p/7903edeb1baf4bfc80cb90ae41597d97) | Organisation |
+| [Tamsin](https://app.notion.com/p/43622957adfb815e9ecec2a8482c434a) | NPC |
 | [Thaelion Vireth](https://app.notion.com/p/41422957adfb814284dfedc88fbcdb3d) | NPC |
 | [The Arbiter of the Empty Throne](https://app.notion.com/p/a6a5c00a1fe54c2e96358421b43bbd53) | NPC |
 | [The Ascendant Keep](https://app.notion.com/p/40f22957adfb80659e99c118270ff6d9) | Place |
@@ -261,6 +264,7 @@ The following entries were read from the main Campaign Database. Link a page whe
 | [The Nest](https://app.notion.com/p/f5cb17238ca640fdba3e33467db916a0) | Place |
 | [The Nomadic Citadel](https://app.notion.com/p/558a22eec90b487cab37c0b58f168161) | Place |
 | [The North Dock](https://app.notion.com/p/ceb9f41c5813408898a708cdc55ae2bd) | Place |
+| [The Quiet Voice](https://app.notion.com/p/43622957adfb81849e5dd743bb6afe62) | NPC |
 | [The Relocation](https://app.notion.com/p/24eb56e4e75f4ed18e4a498d07e72004) | Uncategorised |
 | [The Saltseers](https://app.notion.com/p/41422957adfb81d98054f948d73f67e1) | Organisation |
 | [The Sandswept Ruins](https://app.notion.com/p/41422957adfb8176b60aedefdec0c63b) | Place |

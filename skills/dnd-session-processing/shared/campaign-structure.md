@@ -18,9 +18,9 @@ Facts about the STRIKE campaign's Notion layout that several stages need. Stage 
 
 ## Page visibility
 
-- **Player-visible:** session summaries, player journals, and entity pages. Write on them only what the party knows, or, in a journal, what that character knows.
-- **DM-only:** the DM Hub, DM Secrets, Campaign Ideas, `Session NN` preparation pages, and Uncategorised pages other than player journals and session summaries. DM-only truth goes in DM Secrets.
-- On player-visible pages, link only player-visible pages.
+- **Player-read:** session summaries and player journals, and nothing else. Write on them only what the party knows, or, in a journal, what that character knows.
+- **DM-facing:** every other page, entity pages included. Session processing still records session facts on entity pages and puts DM-only truth in DM Secrets (stage 8). `dnd-narrative-planning` may put an entity's hidden lore on its own page.
+- On player-read pages, never link the DM Hub, DM Secrets, Campaign Ideas or `Session NN` preparation pages.
 
 ## Campaign Ideas
 

@@ -2,7 +2,7 @@
 
 The campaign has no Item pages yet, so there is no page to copy. Use this template for new Item pages. Once Item pages exist, follow the existing ones instead, and the user can update this template to match.
 
-Item pages are player-visible. Write only what the party knows. Hidden properties and true history go in DM Secrets.
+Session processing writes only what the party knows on Item pages. Hidden properties and true history go in DM Secrets.
 
 ---
 

@@ -91,7 +91,9 @@ Campaign Ideas holds only undecided or unrevealed plans. When an idea looks deci
 
 Every change is proposed and written **one at a time**. Never show a batch of changes.
 
-1. **List the queue in one line**, for example "6 changes to DM Secrets, 1 to the DM Hub", so the user knows how many are coming. Order it by page, then top to bottom within the page.
+1. **List the queue in one line**, for example "2 new pages, 6 changes to DM Secrets, 1 to the DM Hub", so the user knows how many are coming. New pages come first, then changes to existing entity pages, then the DM Secrets, DM Hub and Campaign Ideas changes; within a page, top to bottom.
+   - **New entities get pages first.** Every **New:** NPC, Place, Organisation or House that the queued changes name, and that is likely to matter again, gets its own page in the main Campaign Database before any change that mentions it, so later changes can link it. Search the database for the name first; if a page exists, update it instead. Copy the format of a comparable page and set `Category` (and `Parent Location` where one fits). Write the entity's own lore, hidden truth included: players read only journals and session summaries. Plot that spans several entities stays in DM Secrets, linking each page.
+   - **Entity lore goes on the entity's page.** New truth about an existing NPC, Place, Organisation or House (its members, structure, history, hidden role) is a change to that entity's page, queued after the new pages. DM Secrets keeps only the cross-entity plot and a short pointer to the pages.
 2. **Fresh-read the target page** before proposing the first change on it. Draft every change from that read: copy existing text character for character, and match the section's existing style. If the page already holds a queued change (the user added it by hand), drop it from the queue and say so.
 3. **Propose one change** in `templates/change-block.md` format, numbered `n of N`. Then stop and wait.
 4. **The user replies:**
@@ -99,9 +101,9 @@ Every change is proposed and written **one at a time**. Never show a batch of ch
    - A correction ("drop the last sentence"): revise, show the change again, wait again.
    - `SKIP`: leave it, and move on.
    Anything else ("looks good", "ok") is not approval: ask for `APPLY`.
-5. **Write and verify.** Use `notion-update-page` (`update_content` to replace, `insert_content` to add) with `preserve_internal_links: true`. Reread the edited part and confirm the change landed, nearby content is intact, and every link is a hyperlink, not a mention.
+5. **Write and verify.** Use `notion-update-page` (`update_content` to replace, `insert_content` to add) with `preserve_internal_links: true`. For a new page, use `notion-create-pages` with `preserve_internal_links: true` in the page object, then add its row to `../dnd-session-processing/shared/linked-pages.md` ("Index update rules"). Reread the edited part and confirm the change landed, nearby content is intact, and every link is a hyperlink, not a mention.
 6. **Report in one line** ("Written and verified: 1 of 6"), then propose the next change in the same message.
 
 Follow these sections of `../dnd-session-processing/shared/notion-rules.md`: "Writing" (targeted changes, matching text for `update_content`), "Links: hyperlinks, never mentions", "Verifying" and "Failure handling". Its stage gates (`SUMMARY FINAL`, stage numbering, change logs) belong to session processing and do not apply here.
 
-Write only to the DM Hub, DM Secrets and Campaign Ideas unless the user names another page. Never create a page without asking first.
+Write only to the DM Hub, DM Secrets, Campaign Ideas and the entity pages from step 1 unless the user names another page. Every new page is proposed and approved like any other change.
